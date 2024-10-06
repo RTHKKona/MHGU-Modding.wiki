@@ -4,6 +4,7 @@
 <details>
   <summary>Various file/ingame IDs</summary>
 
+  * [Item IDs](https://github.com/RTHKKona/MHGUModding/wiki/Item-IDs)
   * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
 </details>
 
