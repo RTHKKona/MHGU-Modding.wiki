@@ -2,8 +2,8 @@
 
 # IDs
 <details>
-    <summary>Various file/ingame IDs</summary>
+  <summary>Various file/ingame IDs</summary>
 
-    * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
+  * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
 </details>
 
