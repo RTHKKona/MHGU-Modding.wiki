@@ -6,5 +6,6 @@
 
   * [Item IDs](https://github.com/RTHKKona/MHGUModding/wiki/Item-IDs)
   * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
+  * [Skill IDs](https://github.com/RTHKKona/MHGUModding/wiki/Skill-IDs)
 </details>
 
