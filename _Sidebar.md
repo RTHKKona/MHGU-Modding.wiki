@@ -5,6 +5,7 @@
   <summary>Various file/ingame IDs</summary>
 
   * [Item IDs](https://github.com/RTHKKona/MHGUModding/wiki/Item-IDs)
+  * [Monster IDs](https://github.com/RTHKKona/MHGUModding/wiki/Monster-IDs)
   * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
   * [Skill IDs](https://github.com/RTHKKona/MHGUModding/wiki/Skill-IDs)
 </details>
