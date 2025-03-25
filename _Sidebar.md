@@ -1,12 +1,9 @@
 # [Home](https://github.com/RTHKKona/MHGUModding/wiki)
 
-***
-
 # SFX/Audio Modding
-<details>
-  * [Opus Audio Modding](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio-Modding)
-  * 
-</details>
+<buh>
+  * [Opus](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio-Modding)
+</buh>
 
 # IDs
 <details>
