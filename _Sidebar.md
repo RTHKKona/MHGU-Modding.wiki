@@ -2,7 +2,6 @@
 
 # Core Tools
 <list>
-  <summary>Recommended Tools</summary>
 
   * [Tools List](https://github.com/RTHKKona/MHGUModding/wiki/Tools-List)
 </list>
