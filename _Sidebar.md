@@ -1,4 +1,4 @@
-# [Home](https://github.com/RTHKKona/MHGUModding/wiki)
+## [Home](https://github.com/RTHKKona/MHGUModding/wiki)
 
 # Core Tools
 <list>
