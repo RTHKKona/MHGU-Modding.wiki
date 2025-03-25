@@ -4,6 +4,8 @@
 
 # SFX/Audio Modding
 <details>
+  * [Opus Audio Modding](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio-Modding)
+  * 
 </details>
 
 # IDs
