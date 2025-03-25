@@ -1,7 +1,7 @@
 Requirements:
-	have an extracted romfs (Ryujinx can do this)
-	Audacity
-	A copy of Handburger Modkit - Ifrit
+* have an extracted romfs (Ryujinx can do this)
+* Audacity
+* A copy of Handburger Modkit - Ifrit
 	
 1. Get audio file (.mp3, .m4a, .wav, etc)
 2. Import your audio into Audacity or any audio editing software. I choose Audacity because it is freeware and works well.
