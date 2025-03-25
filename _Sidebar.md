@@ -1,5 +1,11 @@
 # [Home](https://github.com/RTHKKona/MHGUModding/wiki)
 
+# SFX/Audio Modding
+<details>
+  * Opus Modding
+  * MCA/ADPCM Modding
+</details>
+
 # IDs
 <details>
   <summary>Various file/ingame IDs</summary>
