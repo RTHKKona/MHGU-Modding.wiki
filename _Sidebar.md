@@ -10,14 +10,43 @@
 
 </list>
 
-# SFX/Audio Modding
+## Audio Modding
 <details>
 
   * [Opus](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio)
   * [Mca/Adpcm](https://github.com/RTHKKona/MHGUModding/wiki/Mca_Adpcm-Audio)
 </details>
 
-# IDs
+## Armour Modding
+<armour>
+
+  * 
+  * 
+</armour>
+
+## Monster Modding
+<monster>
+
+  * 
+  * 
+</monster>
+
+## Custom Quest Modding
+<CQ>
+
+  * 
+  * 
+</CQ>
+
+
+## Weapon Modding
+<weapon>
+
+  * 
+  * 
+</weapon>
+
+## IDs
 <details>
   <summary>Various file/ingame IDs</summary>
 
