@@ -6,7 +6,6 @@
 <list>
 
   * [Unpacking romfs](https://github.com/RTHKKona/MHGUModding/wiki/Unpacking-romfs)
-
   * [Tools List](https://github.com/RTHKKona/MHGUModding/wiki/Tools-List)
 
 </list>
