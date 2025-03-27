@@ -32,13 +32,13 @@
 ## Armour and Weapon Modding
 <armour>
 
-  * armour
+  * [Armour Modding](https://github.com/RTHKKona/MHGUModding/wiki/Armour-Modding)
   * 
 </armour>
 
 <weapon>
 
-  * weapon
+  * [Weapon Modding](https://github.com/RTHKKona/MHGUModding/wiki/Weapon-Modding)
   * 
 </weapon>
 
@@ -46,14 +46,14 @@
 # Custom Quest Modding
 <CQ>
 
-  * 
+  * [Custom Quest](https://github.com/RTHKKona/MHGUModding/wiki/Custom-Quest)
   * 
 </CQ>
 
 ## Item Modding
 <item>
 
-  * 
+  * [Item Editing](https://github.com/RTHKKona/MHGUModding/wiki/Item-Editing)
   * 
 </item>
 
