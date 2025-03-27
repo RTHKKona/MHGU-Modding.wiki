@@ -51,6 +51,13 @@
   * 
 </CQ>
 
+## Item Modding
+<item>
+
+  * 
+  * 
+</item>
+
 ## IDs
 <details>
   <summary>Various file/ingame IDs</summary>
@@ -60,4 +67,3 @@
   * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
   * [Skill IDs](https://github.com/RTHKKona/MHGUModding/wiki/Skill-IDs)
 </details>
-
