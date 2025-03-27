@@ -17,12 +17,12 @@
   * [Mca/Adpcm](https://github.com/RTHKKona/MHGUModding/wiki/Mca_Adpcm-Audio)
 </details>
 
-## Armour Modding
-<armour>
+# Models and Textures Modding
+<model>
 
   * 
   * 
-</armour>
+</model>
 
 ## Monster Modding
 <monster>
@@ -31,20 +31,25 @@
   * 
 </monster>
 
-## Custom Quest Modding
-<CQ>
-
-  * 
-  * 
-</CQ>
-
-
-## Weapon Modding
+## Armour and Weapon Modding
 <weapon>
 
   * 
   * 
 </weapon>
+
+<armour>
+
+  * 
+  * 
+</armour>
+
+# Custom Quest Modding
+<CQ>
+
+  * 
+  * 
+</CQ>
 
 ## IDs
 <details>
