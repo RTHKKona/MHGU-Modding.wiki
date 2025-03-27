@@ -11,11 +11,9 @@
 </list>
 
 ## Audio Modding
-<details>
 
   * [Opus](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio)
   * [Mca/Adpcm](https://github.com/RTHKKona/MHGUModding/wiki/Mca_Adpcm-Audio)
-</details>
 
 # Models and Textures Modding
 <model>
@@ -32,17 +30,18 @@
 </monster>
 
 ## Armour and Weapon Modding
+<armour>
+
+  * armour
+  * 
+</armour>
+
 <weapon>
 
-  * 
+  * weapon
   * 
 </weapon>
 
-<armour>
-
-  * 
-  * 
-</armour>
 
 # Custom Quest Modding
 <CQ>
