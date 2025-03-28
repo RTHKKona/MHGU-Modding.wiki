@@ -39,7 +39,7 @@
 <weapon>
 
   * [Weapon Modding](https://github.com/RTHKKona/MHGUModding/wiki/Weapon-Modding)
-  * 
+  * [Weapon Transmog](https://github.com/RTHKKona/MHGUModding/wiki/Weapon-Transmog)
 </weapon>
 
 
