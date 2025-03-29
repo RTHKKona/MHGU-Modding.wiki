@@ -1,6 +1,6 @@
 # Introduction
 
-MHGU uses a collection of file format for the game. One of it's most common file type are .arc files as its proprietary compressed format, in which Kuriimu2 can be used to extract the nested files within it. 
+MHGU uses a collection of file formats for running the game. One of it's most common file type are .arc files as its proprietary compressed format, in which Kuriimu2 can be used to extract the nested files within it. 
 
 ## Requirements
 
