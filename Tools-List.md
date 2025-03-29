@@ -10,12 +10,14 @@
 
 ## Audio
 * Handburger Modkit - Ifrit
-> Used for .opus and .mca creation and modification
+> [HBMK-IFRIT](https://gamebanana.com/tools/17846) Used for .opus and .mca creation and modification.
 
 ## Models
 * Autodesk 3DSMAX 2012
 * Autodesk 3DSMAX 2017 SP3
 * Revilib TEX to DDS
+> [Revillib Github](https://github.com/PredatorCZ/RevilLib)
+
 
 # Custom Quests
 * MHGUQuestEditor (Fexty)
