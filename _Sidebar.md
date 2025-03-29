@@ -10,6 +10,19 @@
 
 </list>
 
+
+## Gameplay Advice/Info
+
+  <gameplay>
+
+  > * Comprehensive MHXX App by Pings - [Pings MHXX Dex](https://sites.google.com/site/pingsdex/pingsmhxxdex?authuser=0)
+  >       > [License BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+  > * Yet Another Damage Calculator Unite v 1.1 by Awesomeosity [YADC](https://awesomeosity.github.io/YADC_Web/index.html)
+  > * Reddit Guides [Reddit Guides](https://www.reddit.com/r/MonsterHunter/wiki/weapon_guides-mhgen/)
+  </gameplay>
+
+***
+
 ## Audio Modding
 
   * [Opus](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio)
@@ -68,14 +81,3 @@
 </details>
 
 
-## Gameplay Advice/Info
-
-  <gameplay>
-
-  > * Comprehensive MHXX App by Pings - [Pings MHXX Dex](https://sites.google.com/site/pingsdex/pingsmhxxdex?authuser=0)
-  >       > [License BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
-  > * Yet Another Damage Calculator Unite v 1.1 by Awesomeosity [YADC](https://awesomeosity.github.io/YADC_Web/index.html)
-  > * Reddit Guides [Reddit Guides](https://www.reddit.com/r/MonsterHunter/wiki/weapon_guides-mhgen/)
-  </gameplay>
-
-***
