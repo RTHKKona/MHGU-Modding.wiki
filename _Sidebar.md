@@ -2,7 +2,7 @@
 
 ***
 
-# Getting Started
+## Getting Started
 <list>
 
   * [Unpacking romfs](https://github.com/RTHKKona/MHGUModding/wiki/Unpacking-romfs)
@@ -57,7 +57,7 @@
 </weapon>
 
 
-# Custom Quest Modding
+## Custom Quest Modding
 <CQ>
 
   * [Custom Quest](https://github.com/RTHKKona/MHGUModding/wiki/Custom-Quest)
