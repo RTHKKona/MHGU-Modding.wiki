@@ -71,18 +71,9 @@
 ## Gameplay Advice
 
 * Comprehensive MHXX App by Pings - [Pings MHXX Dex](https://sites.google.com/site/pingsdex/pingsmhxxdex?authuser=0)
-
-
-
-
+> [License BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 
 ***
-
-
-
-
-
-
 
 
