@@ -69,7 +69,20 @@
 
 
 ## Gameplay Advice
-<advice>
 
 * Comprehensive MHXX App by Pings - [Pings MHXX Dex](https://sites.google.com/site/pingsdex/pingsmhxxdex?authuser=0)
-</advice>
+
+
+
+
+
+
+***
+
+
+
+
+
+
+
+
