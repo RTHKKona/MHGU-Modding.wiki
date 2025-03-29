@@ -1,11 +1,16 @@
 ## General Use
 * Kuriimu2
+> Used for .arc opening, some .tex previews, .arc recompression
 * Python 3.11
+> Needed for some programs
 * 010 Editor/HxD
-* Emulator/modded Switch
+> Needed for editing hexcode directly/applying templates onto data
+* Switch Emulator/Modded Switch
+> Required for using mods in any capacity
 
 ## Audio
 * Handburger Modkit - Ifrit
+> Used for .opus and .mca creation and modification
 
 ## Models
 * Autodesk 3DSMAX 2012
