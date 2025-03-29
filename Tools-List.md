@@ -1,12 +1,13 @@
 ## General Use
 * Kuriimu2
-> Used for .arc opening, some .tex previews, .arc recompression
-* Python 3.11
-> Needed for some programs
-* 010 Editor/HxD
-> Needed for editing hexcode directly/applying templates onto data
+> [Kuriimu2 Download](https://github.com/FanTranslatorsInternational/Kuriimu2/releases/) Used for .arc opening, some .tex previews, .arc recompression
+* Python 3.1*
+> [Python Download](https://www.python.org/downloads/) Needed for some programs
+*  010 Editor/HxD
+> [HxD Download](https://mh-nexus.de/en/downloads.php?product=HxD20) Needed for editing hexcode directly/applying templates onto data
 * Switch Emulator/Modded Switch
 > Required for using mods in any capacity
+> We will not be providing these for piracy concerns.
 
 ## Audio
 * Handburger Modkit - Ifrit
@@ -17,7 +18,10 @@
 * Autodesk 3DSMAX 2017 SP3
 * Revilib TEX to DDS
 > [Revillib Github](https://github.com/PredatorCZ/RevilLib)
+* MTFramework Tools by Lukas C
+> [MT Framework Tools Download](https://www.dropbox.com/s/4ufvrgkdsioe3a6/MT%20Framework.mzp?dl=0) Used for model, animation import and Simple IK creation. Tool is written under 3ds max 2017 SP3 however it should work for older versions as well.
 
 
 # Custom Quests
 * MHGUQuestEditor (Fexty)
+> [MHGUQuestEditor Download](https://github.com/Fexty12573/MHGUQuestEditor/releases) A custom quest editor for MHGU (WIP)
