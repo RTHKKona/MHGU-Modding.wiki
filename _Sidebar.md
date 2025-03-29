@@ -11,7 +11,7 @@
 </list>
 
 
-## Gameplay Advice/Info
+## Gameplay Info/Saves
 
   <gameplay>
 
@@ -20,8 +20,10 @@
   > * Yet Another Damage Calculator Unite v 1.1 by Awesomeosity [YADC](https://awesomeosity.github.io/YADC_Web/index.html)
   > * Reddit Guides [Reddit Guides](https://www.reddit.com/r/MonsterHunter/wiki/weapon_guides-mhgen/)
   > * [Kiranico (MHGU)](https://mhgu.kiranico.com/)
+  > * MHGU Save File Editor [Silverjolteon's MHGU Save Manager](https://silverjolteon.github.io/MHGU/save-manager/index.html)
 
   </gameplay>
+
 ***
 
 ## Audio Modding
