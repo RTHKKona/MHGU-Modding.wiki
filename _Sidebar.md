@@ -66,3 +66,10 @@
   * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
   * [Skill IDs](https://github.com/RTHKKona/MHGUModding/wiki/Skill-IDs)
 </details>
+
+
+## Gameplay Advice
+<advice>
+
+* Comprehensive MHXX App by Pings - [Pings MHXX Dex](https://sites.google.com/site/pingsdex/pingsmhxxdex?authuser=0)
+</advice>
