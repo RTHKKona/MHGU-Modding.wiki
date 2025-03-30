@@ -2,7 +2,7 @@ With permission from FeckNeck
 
 ***
 
-## MHGU Weapon Transmog Tool
+## FeckNeck's MHGU Weapon Transmog Tool
 
 [Link to MHGU Transmog](https://github.com/FeckNeck/mhgu-weapon-transmog-tool)
 
