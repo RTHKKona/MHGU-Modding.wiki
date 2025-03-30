@@ -8,17 +8,17 @@ These files contain most data relating to melee attacks. First open the wxx.arc 
 Now you can open the file with a hex editor, I recommend setting the bytes per row to 56 as that’s how long each entry is.
 
 The values you care about are:
-Motion Value (+4, byte)
-Damage Type (+12, byte, 01 is blunt and 02 is sever)
-KO (+34, byte)
-Weapon Gauge Generation (+38, byte, LS Aura, DB Demon Gauge, CB Phials, and Prowler Support Gauge) Only affects on-hit generation so for example you can't change how much gauge LS spirit attacks use (though you could make them regain spirit on hit for the same effect)
-Exhaust (+39, byte)
-Ailment Modifier (+40, float32)
-Stagger Modifier (+44, float32)
-Hunter Art Generation (+48, byte)
-Alchemy Gauge Generation (+52, byte)
-Valor Gauge Generation (+54, byte)
-There might be some other values which could be useful but I haven't been able to ID any of them
+* Motion Value (+4, byte)
+* Damage Type (+12, byte, 01 is blunt and 02 is sever)
+* KO (+34, byte)
+* Weapon Gauge Generation (+38, byte, LS Aura, DB Demon Gauge, CB Phials, and Prowler Support Gauge) Only affects on-hit generation, not on use (LS spirit slashes or SA sword attacks)
+* Exhaust (+39, byte)
+* Ailment Modifier (+40, float32)
+* Stagger Modifier (+44, float32)
+* Hunter Art Generation (+48, byte)
+* Alchemy Gauge Generation (+52, byte)
+* Valor Gauge Generation (+54, byte)
+* There might be some other values which could be useful but I haven't been able to ID any of them
 
 ## Shell Data
 * These have most data relating to non melee attacks (CB phials, GL shelling, Bow arrows, Bowgun shots, etc). These are also 56 bytes per entry.
@@ -39,26 +39,27 @@ The values you care about are:
 * Valor Gauge Generation (+48, byte)
 
 For Ailment type you have:
-* 01_sleep
-* 02_poison 
-* 03_sleep+poison 
-* 04_para 
-* 05_para+sleep 
-* 06_para+poison 
-* 07_para+poison+sleep 
-* 08_blast? (might be 2^17, haven't tested if this is the case yet)
-* 09_sleep+blast 
-* 10_poison+blast 
-* 11_sleep+poison+blast 
-* 12_para+blast 
-* 13_sleep+para+blast 
-* 14_para+poison+blast 
-* 15_sleep+poison+para+blast   	
+* 01_Sleep
+* 02_Poison 
+* 03_Sleep+Poison 
+* 04_Para 
+* 05_Para+Sleep 
+* 06_Para+Poison 
+* 07_Para+Poison+Sleep 
+* 08_Tranq
+* 09_Sleep+Tranq
+* 10_Poison+Tranq
+* 11_Sleep+Poison+Tranq
+* 12_Para+Tranq
+* 13_Sleep+Para+Tranq
+* 14_Para+Poison+Tranq
+* 15_Sleep+Poison+Para+Tranq
 * 16_Fire
 * 32_Water
 * 64_Thunder
 * 128_Dragon
 * 512_Ice
+* 2^17_Blast
 
 Palico skill and moves costs
 * For skills extract ot_skl located in loc/arc/resident.arc/otomo, and sp_act_base located in loc/arc/resident.arc/otomo/support. 
