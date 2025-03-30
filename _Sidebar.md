@@ -34,14 +34,13 @@
 # Models and Textures Modding
 <model>
 
-  * 
-  * 
+  * [Model and Texture Extraction](https://github.com/RTHKKona/MHGU-Modding/wiki/Model-Texture-Extract)
 </model>
 
 ## Monster Modding
 <monster>
 
-  * 
+  * [Monster Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/Monster-Modding)
   * 
 </monster>
 
