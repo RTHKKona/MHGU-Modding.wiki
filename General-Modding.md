@@ -1,3 +1,5 @@
+Ported with permission from Google Docs from Poto [Link](https://docs.google.com/document/d/1AC15_xkKFepAdEEqqeE9Hg0N8viWSY3N9mjqAf6DNDY/edit?tab=t.0) ; Credits to Schguki, Aradi
+
 # Editing Game Data
 The following sections provide more details on how to edit certain parts of the game’s data. This includes things like weapon MVs, palico skill costs, kinsect data, etc.
 
