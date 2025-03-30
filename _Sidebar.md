@@ -41,14 +41,12 @@
 <monster>
 
   * [Monster Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/Monster-Modding)
-  * 
 </monster>
 
 ## Armour and Weapon Modding
 <armour>
 
   * [Armour Modding](https://github.com/RTHKKona/MHGUModding/wiki/Armour-Modding)
-  * 
 </armour>
 
 <weapon>
@@ -62,14 +60,12 @@
 <CQ>
 
   * [Custom Quest](https://github.com/RTHKKona/MHGUModding/wiki/Custom-Quest)
-  * 
 </CQ>
 
 ## Item Modding
 <item>
 
   * [Item Editing](https://github.com/RTHKKona/MHGUModding/wiki/Item-Editing)
-  * 
 </item>
 
 ## IDs
