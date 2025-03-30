@@ -49,6 +49,11 @@
   * [Weapon Transmog](https://github.com/RTHKKona/MHGUModding/wiki/Weapon-Transmog)
 </weapon>
 
+## General Game Modding
+<general>
+
+  * [General Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/General-Modding)
+</general>
 
 ## Custom Quest Modding
 <CQ>
