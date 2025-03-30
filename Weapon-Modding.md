@@ -1,4 +1,4 @@
-Ported from GReinoso96, Aradi147's XXModding. Much Appreciated! [Link](https://github.com/GReinoso96/XXModding/wiki/Weapons) ; Ported with permission from Google Docs from Poto [Link](https://docs.google.com/document/d/1AC15_xkKFepAdEEqqeE9Hg0N8viWSY3N9mjqAf6DNDY/edit?tab=t.0)
+Ported from GReinoso96, Aradi147's XXModding. Much Appreciated! [Link](https://github.com/GReinoso96/XXModding/wiki/Weapons) ; Ported with permission from Google Docs from Poto [Link](https://docs.google.com/document/d/1AC15_xkKFepAdEEqqeE9Hg0N8viWSY3N9mjqAf6DNDY/edit?tab=t.0) ; Credits to Schguki, Aradi
 
 ## Weapon IDs
   > Credit to Jeck95
