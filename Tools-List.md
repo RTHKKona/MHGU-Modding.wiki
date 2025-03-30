@@ -15,13 +15,15 @@
 
 ## Models
 * Autodesk 3DSMAX 2012
+> MHGU Plugin [MT Framework MHGU.zip](https://github.com/user-attachments/files/19524545/MT.Framework.MHGU.zip)
 * Autodesk 3DSMAX 2017 SP3
+  * MTFramework Tools by Lukas C
+  > [MT Framework Tools Download](https://www.dropbox.com/s/4ufvrgkdsioe3a6/MT%20Framework.mzp?dl=0) Used for model, animation import and Simple IK creation. Tool is written under 3ds max 2017 SP3 however it should work for older versions as well.
 * Revilib TEX to DDS
 > [Revillib Github](https://github.com/PredatorCZ/RevilLib)
 * RevilMax
 > [RevilMax](https://github.com/PredatorCZ/RevilMax) used for lmt files for MT Framework
-* MTFramework Tools by Lukas C
-> [MT Framework Tools Download](https://www.dropbox.com/s/4ufvrgkdsioe3a6/MT%20Framework.mzp?dl=0) Used for model, animation import and Simple IK creation. Tool is written under 3ds max 2017 SP3 however it should work for older versions as well.
+
 
 
 # Custom Quests
