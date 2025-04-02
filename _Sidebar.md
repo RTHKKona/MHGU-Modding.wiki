@@ -75,6 +75,7 @@
   * [Monster IDs](https://github.com/RTHKKona/MHGUModding/wiki/Monster-IDs)
   * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
   * [Skill IDs](https://github.com/RTHKKona/MHGUModding/wiki/Skill-IDs)
+  * [Weapon IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-IDs)
 </details>
 
 
