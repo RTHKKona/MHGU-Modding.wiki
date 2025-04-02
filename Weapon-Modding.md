@@ -3,35 +3,21 @@ Ported from GReinoso96, Aradi147's XXModding. Much Appreciated! [Link](https://g
 ## Weapon IDs
   > Credit to Jeck95
 
-`00 | Greatsword`
-
-`01 | Sword and Shield`
-
-`02 | Hammer`
-
-`03 | Lance`
-
-`04 | Heavy Bowgun`
-
-`06 | Light Bowgun`
-
-`07 | Long Sword`
-
-`08 | Switch Axe`
-
-`09 | Gunlance`
-
-`10 | Bow`
-
-`11 | Dual Blades`
-
-`12 | Hunting Horn`
-
-`13 | Insect Glaive`
-
-`14 | Charge Blade`
-
-`15 | Palico`
+*  00 | Greatsword
+* 01 | Sword and Shield
+* 02 | Hammer
+* 03 | Lance
+* 04 | Heavy Bowgun
+* 06 | Light Bowgun
+* 07 | Long Sword
+* 08 | Switch Axe
+* 09 | Gunlance
+* 10 | Bow
+* 11 | Dual Blades
+* 12 | Hunting Horn
+* 13 | Insect Glaive
+* 14 | Charge Blade
+* 15 | Palico
 
 
 <html><body>
