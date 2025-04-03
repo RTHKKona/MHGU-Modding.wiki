@@ -76,6 +76,7 @@
   * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
   * [Skill IDs](https://github.com/RTHKKona/MHGUModding/wiki/Skill-IDs)
   * [Weapon IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-IDs)
+  * [Palico IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Palico-IDs)
 </details>
 
 
