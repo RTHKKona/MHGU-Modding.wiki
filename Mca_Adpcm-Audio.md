@@ -12,8 +12,8 @@
 7. Re-open Kuriimu2 and open your 01.arc again. Right click the folder and click replace with the desired changed files nested inside. 
 8. Create a directory that mimics the old one for where you place your new modified .arc file. in my case it would be ~/arc/player/com/f/vo/01.arc
 9. Move this romfs directory that you created and place it into your emulator/modded Switch.
-9a. if you are using Yuzu, make a folder called VoiceMod or whatever you like and place your romfs folder into it. Then right click on MHGU and click Open Mod Data Location. Place your folder there.
-9b. If you are using Ryujinx, rightclick on MHGU and select Mod Directory and drop the romfs file
-9c. If you are using a modded Switch, navigate to  Atmosphere > contents > 0100770008dd8000 and drop the romfs file there.
+* 9a. if you are using Yuzu, make a folder called VoiceMod or whatever you like and place your romfs folder into it. Then right click on MHGU and click Open Mod Data Location. Place your folder there.
+* 9b. If you are using Ryujinx, rightclick on MHGU and select Mod Directory and drop the romfs file
+* 9c. If you are using a modded Switch, navigate to  Atmosphere > contents > 0100770008dd8000 and drop the romfs file there.
 10. And if you did all that, you should have the mod working!
 
