@@ -15,7 +15,7 @@
 
   <gameplay>
 
-  > [Savedata, Gameplay, and You](https://github.com/RTHKKona/MHGU-Modding/wiki/SaveDataGameplayYou)
+  > [Savedata, Gameplay, and You](https://github.com/RTHKKona/MHGU-Modding/wiki/SaveData,-Gameplay,-and-You)
   </gameplay>
 
 ***
