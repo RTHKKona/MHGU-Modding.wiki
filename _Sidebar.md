@@ -28,7 +28,7 @@
 # Models and Textures Modding
 <model>
 
-  * [Model and Texture Extraction](https://github.com/RTHKKona/MHGU-Modding/wiki/Model-Texture-Extract)
+  * [Model and Texture Extraction](https://github.com/RTHKKona/MHGU-Modding/wiki/Model-and-Texture-Extract)
 </model>
 
 ## Monster Modding
