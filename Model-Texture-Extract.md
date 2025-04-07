@@ -1,11 +1,19 @@
 # WIP
 
-1. Get romfs
-2. Use Kuriimu2 to extract arc.
-3. Copy your original arc files
-3a. mod files are models, mrl are material data files, .tex are textures
-4. Convert your .tex or .mod to .dds and .gltf respectively with Revillib
-5. Edit and change with Paint/Photoshop/Blender
-6. Convert .dds back to tex
-7. Reimport back into arc with Kuriimu2
-8. Place arc back into romfs folder
+
+## Getting Models
+
+* 1. Get romfs
+* 2. Use Kuriimu2 to extract arc with the MT ARC plugin within kuriimu
+* 3. Copy your original arc file containing what you want. 
+
+***
+
+Enemies will be within arc/enemy/, weapons will be within their own sub-folder /arc/weapon/w**/, armour pieces are in /arc/player/com/(gender)/(number of armour) OR hair-arc
+
+***
+
+* 4. .mod files are models, .mrl are material data files, .tex are textures, .lmt are animations
+* 5. ???
+
+
