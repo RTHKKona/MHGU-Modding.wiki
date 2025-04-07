@@ -26,7 +26,7 @@
 
 ***
 
-Enemies will be within arc/enemy/, weapons will be within their own sub-folder /arc/weapon/w**/, armour pieces are in /arc/player/com/(gender)/(number of armour) OR hair-arc
+Enemies will be within arc/enemy/, weapons will be within their own sub-folder /arc/weapon/w**/, armour pieces are in /arc/player/com/(gender)/(number of armour), hair is in /(gender)/
 
 ***
 
