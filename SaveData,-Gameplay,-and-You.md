@@ -10,3 +10,5 @@
 
 ## Saves and Save Editing
 * MHGU Save File Editor [Silverjolteon's MHGU Save Manager](https://silverjolteon.github.io/MHGU/save-manager/index.html)
+* Dawnshifter's [MHXX Switch Save Editor](https://github.com/Dawnshifter/MHXXSwitchSaveEditor)
+* AlexanderLance's [MHGU-MHXX-Save-Converter-Script](https://github.com/Alexander-Lancellott/MHGU-MHXX-Save-Converter-Script)
