@@ -58,7 +58,7 @@
 ## Custom Quest Modding
 <CQ>
 
-  * [Custom Quest](https://github.com/RTHKKona/MHGUModding/wiki/Custom-Quest)
+  * [Custom Quest Modding](https://github.com/RTHKKona/MHGUModding/wiki/Custom-Quest-Modding)
 </CQ>
 
 ## Item Modding
