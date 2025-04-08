@@ -3,9 +3,7 @@
   > [License BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 * Yet Another Damage Calculator Unite v 1.1 by Awesomeosity [YADC](https://awesomeosity.github.io/YADC_Web/index.html)
-
 * Reddit Guides [Reddit Guides](https://www.reddit.com/r/MonsterHunter/wiki/weapon_guides-mhgen/)
-
 * [Kiranico (MHGU)](https://mhgu.kiranico.com/)
 
 ## Saves and Save Editing
