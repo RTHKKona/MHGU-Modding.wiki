@@ -1,8 +1,10 @@
 ## General Use
 * Kuriimu2
 > [Kuriimu2 Download](https://github.com/FanTranslatorsInternational/Kuriimu2/releases/) Used for .arc opening, some .tex previews, .arc recompression
-* Python 3.1*
-> [Python Download](https://www.python.org/downloads/) Needed for some programs
+* Latest Python 3.*
+> [Python Download](https://www.python.org/downloads/) Needed for some programs.
+
+> Some programs require 2.7 (dasding mhtools)
 *  010 Editor/HxD
 > [HxD Download](https://mh-nexus.de/en/downloads.php?product=HxD20) Needed for editing hexcode directly/applying templates onto data
 * Switch Emulator/Modded Switch
