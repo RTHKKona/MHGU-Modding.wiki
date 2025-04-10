@@ -3,13 +3,14 @@
 By Handburger
 
 
-* nativeNX/Sound/Bgm/Battle
+nativeNX/Sound/Bgm
+* /Battle
   * Bgm_em_mid01 [Default Combat]
   * Bgm_em_mid02 [Default Combat 2]
   * Bgm_em_Named [Deviant]
-  * Bgm_em_named_dia1
-  * Bgm_em_named_dia2
-  * Bgm_em_neko
+  * Bgm_em_named_dia1 [Deviant ?]
+  * Bgm_em_named_dia2 [Deviant ?]
+  * Bgm_em_neko [Cat tomfoolery-type OST]
   * Bgm_em012_lao1 [Lao Shan Lung OST 1]
   * Bgm_em012_lao2 [Lao Shan Lung OST 2]
   * Bgm_em012_lao3 [Lao Shan Lung OST 3]
@@ -91,58 +92,58 @@ By Handburger
     * Map 26d [ Fortress ]
     * Map 27d [ Forlorn Citadel ]
 
-* Event
+* /Event
   * /Quest/wav
     * ??
   * /Village/event_village/wav
     * ??
 
-Com
-* Bgm_staffroll2 [Credits Roll]
-* bgm_staffrollHD [Credits Roll pt2]
-* Bgm_yukumo_pugy01
-* Bgm_yukumo_pugy02
-* Quest_clear [Red Stamp Quest Clear SFX]
-* Quest_faild [Wind SFX, quest fail]
-* Quest_retire [Wind SFX, quest abandon]
-* Warning [Warning SFX]
-* Bgm_1ochi [Quest Fail OST]
-* Bgm_3ochi [Quest Abandon OST]
-* Bgm_cheese_select [Selecting Food OST]
-* Bgm_cheese_start [Eating OST]
-* Bgm_cheese_result [Food finished eating sfx]
-* Bgm_clear [Main quest Complete OST]
-* Bgm_clear_amatsu
-* Bgm_find [Spotted Monster]
-* Bgm_find_loop
-* Bgm_find_named [Variant]
-* Bgm_kaiko_no
-* Bgm_kaiko_select
-* Bgm_kokoto_heroblade [Pulling out Hero Sword in Kokoto OST]
-* Bgm_kokoto_pugy01
-* Bgm_kokoto_pugy02
-* bgm_MHX_Yukichan01
-* bgm_MHX_Yukichan02
-* Bgm_rankup [Increase Rank upgrade SFX]
-* Bgm_save_belna [Bherna Bed Save]
-* Bgm_save_kokoto [Kokoto Bed Save]
-* Bgm_save_pokke [Pokke Bed Save]
-* Bgm_save_yukumo [Yukumo Bed Save]
-* Bgm_staffroll [Credits Roll]
-* bgm_SubQClear [Subquest Complete SFX]
-* bgm_Tougitaikai
+* /Com
+  * Bgm_staffroll2 [Credits Roll]
+  * bgm_staffrollHD [Credits Roll pt2]
+  * Bgm_yukumo_pugy01
+  * Bgm_yukumo_pugy02
+  * Quest_clear [Red Stamp Quest Clear SFX]
+  * Quest_faild [Wind SFX, quest fail]
+  * Quest_retire [Wind SFX, quest abandon]
+  * Warning [Warning SFX]
+  * Bgm_1ochi [Quest Fail OST]
+  * Bgm_3ochi [Quest Abandon OST]
+  * Bgm_cheese_select [Selecting Food OST]
+  * Bgm_cheese_start [Eating OST]
+  * Bgm_cheese_result [Food finished eating sfx]
+  * Bgm_clear [Main quest Complete OST]
+  * Bgm_clear_amatsu
+  * Bgm_find [Spotted Monster]
+  * Bgm_find_loop
+  * Bgm_find_named [Variant]
+  * Bgm_kaiko_no
+  * Bgm_kaiko_select
+  * Bgm_kokoto_heroblade [Pulling out Hero Sword in Kokoto OST]
+  * Bgm_kokoto_pugy01
+  * Bgm_kokoto_pugy02
+  * bgm_MHX_Yukichan01
+  * bgm_MHX_Yukichan02
+  * Bgm_rankup [Increase Rank upgrade SFX]
+  * Bgm_save_belna [Bherna Bed Save]
+  * Bgm_save_kokoto [Kokoto Bed Save]
+  * Bgm_save_pokke [Pokke Bed Save]
+  * Bgm_save_yukumo [Yukumo Bed Save]
+  * Bgm_staffroll [Credits Roll]
+  * bgm_SubQClear [Subquest Complete SFX]
+  * bgm_Tougitaikai
 
-/Arc/Player/Com
+nativeNX/Arc/Player/Com
 * /M (male)
-  * Vo (voice over)
+  * /Vo (voice over)
     * **.arc [1-20.arc are voices][51-54.arc are special]
 * /F (female)
-  * Vo (voice over)
+  * /Vo (voice over)
     * **.arc [1-20.arc are voices][51-54.arc are special]
-* Fs (?) Footstep sound
-* Arm (?) Arming/Reload sfx?
+* /Fs (?) Footstep sound
+* /Arm (?) Arming/Reload sfx?
 
-/Sound (realtime audio sfx)
+nativeNX/arc/sound (realtime audio sfx)
   * Rt01_j01.arc Item_non.mca (unable to craft[?])
   * Rt01_j02.arc Item_gets.mca (picked up item)
   * Rt01_j03.arc Item_gets02.mca (picked up item alternative)
