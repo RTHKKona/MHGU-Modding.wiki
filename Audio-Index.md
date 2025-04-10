@@ -154,3 +154,11 @@ nativeNX/arc/sound (realtime audio sfx)
   * Rt01_j08.arc Fish_get.mca (fish get?)
   * Rt01_j09.arc Trophy.mca (congrats)
   * Rt01_j10.arc Retire.mca (blank)
+
+
+nativeNX/arc/stage
+* map_com/m00.arc
+  * ..
+  * hit_head_piyori [Impact Head Stunning SFX]
+* quest/shell/com.arc 
+  * hit_head_piyori [Impact Head Stunning SFX]
