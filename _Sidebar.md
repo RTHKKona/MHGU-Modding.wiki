@@ -23,8 +23,8 @@
 ## Audio Modding
 
   * [Audio Index](https://github.com/RTHKKona/MHGU-Modding/wiki/Audio-Index)
-  * [Mca/Adpcm](https://github.com/RTHKKona/MHGUModding/wiki/Mca_Adpcm-Audio)
-  * [Opus](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio)
+  * [Mca/Adpcm SFX](https://github.com/RTHKKona/MHGUModding/wiki/Mca_Adpcm-Audio)
+  * [Opus Music/SFX](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio)
 
 # Models and Textures Modding
 <model>
