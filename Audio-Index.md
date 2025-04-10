@@ -1,51 +1,66 @@
 # File Directory - Audio
 ### This section will showcase the current knowledge of audio file locations within MHGU.
 
-* nativeNX
-* Sound/Bgm/Battle
-  * Bgm_em_mid01 (Default Combat)
-  * Bgm_em_mid02 (Default Combat 2)
-  * Bgm_em_named (Deviant)
+* nativeNX/Sound/Bgm/Battle
+  * Bgm_em_mid01 [Default Combat]
+  * Bgm_em_mid02 [Default Combat 2]
+  * Bgm_em_Named [Deviant]
   * Bgm_em_named_dia1
   * Bgm_em_named_dia2
   * Bgm_em_neko
-  * Bgm_em012_lao1 
-  * Bgm_em012_lao2
-  * Bgm_em012_lao3
-  * bgm_em013_Mira1
-  * Bgm_em013_mira2
-  * bgm_em018_Yiangaruga
-  * bgm_em023_Rajang
-  * bgm_em024_Daola
+  * Bgm_em012_lao1 [Lao Shan Lung OST 1]
+  * Bgm_em012_lao2 [Lao Shan Lung OST 2]
+  * Bgm_em012_lao3 [Lao Shan Lung OST 3]
+  * bgm_em013_Mira1 [Fatalis]
+  * Bgm_em013_mira2 [Fatalis]
+  * bgm_em018_Yiangaruga [Yian Garuga OST]
+  * bgm_em023_Rajang [Rajang OST]
+  * bgm_em024_Daola [Kushala Daora OST]
   * bgm_em025_Ohnazuchi
-  * bgm_em027_Teo
-  * bgm_em032_Tigrex
-  * bgm_em033_Akantor
-  * bgm_em037_Nargacuga
+  * bgm_em027_Teo [Teostra OST]
+  * bgm_em032_Tigrex [Tigrex OST]
+  * bgm_em033_Akantor [Akantor OST]
+  * bgm_em037_Nargacuga [Nargacuga OST]
   * bgm_em038_Ukambas
-  * bgm_em043_Eviljho
+  * bgm_em043_Eviljho [Deviljho OST]
   * bgm_em050_Albatorion
-  * bgm_em057_Zinogre
-  * bgm_em058_Amatsu01
-  * Bgm_em058_amatsu02
-  * bgm_em063_Bracchidios
-  * bgm_em071_Gore
-  * bgm_em071_Gore2
-  * bgm_em072_Shagal
-  * bgm_em077_Sellegios
-  * bgm_em080_Dinobalde
+  * bgm_em057_Zinogre [Zinogre OST]
+  * bgm_em058_Amatsu01 [Amatsu OST]
+  * Bgm_em058_amatsu02 [Amatsu OST 2]
+  * bgm_em063_Bracchidios [Bracchy OST]
+  * bgm_em071_Gore [Gore Magala OST]
+  * bgm_em071_Gore2 [Chaotic Gore Magala OST]
+  * bgm_em072_Shagal [Shagaru Magala OST]
+  * bgm_em077_Sellegios [Serregios OST]
+  * bgm_em080_Dinobalde [Glavenus OST]
+  * bgm_em081_Cocotte
+  * bgm_em082_Yukumo
+  * bgm_em083_Pokke
+  * bgm_em084_Ostgaloa_Stinger
+  * bgm_em084_Ostgaloa_Stinger2
+  * bgm_em084_Ostgaloa01
+  * bgm_em084_Ostgaloa02
+  * bgm_em086_Shinmain [Valstrax OST]
+  * bgm_em087_Lastboss1 [Ahtal-Ka]
+  * bgm_em087_Lastboss2 [Ahtal-Ka]
+  * bgm_em087_Lastboss3 [Ahtal-Ka]
+  * bgm_em087_Lastboss4_1 [Ahtal-Ka]
+  * bgm_em087_Lastboss4_2 [Ahtal-Ka]
+  * bgm_map**_bt [See below for naming scheme. Most map**_bt.opus are here. Of note is that 10, 15, 16, 18, 19, 20, 21 don't have one.]
+
+
 * Title
   * Bgm_title (Title Theme)
   * Bgm_download (DLC Download Theme)
   * Map
-    * V00 (Hunters Hub)
-    * V01 (Bherna)
-    * V02 (Kokoto)
-    * V03 (Pokke)
-    * V04 (Yukumo)
-    * V05 (Palico Ranch)
-    * V06 (Soaratorium)
-    * V07 (G-Rank Hub)
+    * V00 [Hunters Hub]
+    * V01 [Bherna]
+    * V02 [Kokoto]
+    * V03 [Pokke]
+    * V04 [Yukumo]
+    * V05 [Palico Ranch]
+    * V06 [Soaratorium]
+    * V07 [G-Rank Hub]
     * Map 1d/n [ Jurassic Frontier ]
     * Map 2d/n [ Verdant Hills ]
     * Map 3d/n [ Arctic Ridge ]
@@ -80,38 +95,38 @@ Quest
 Village
 
 Com
-* Bgm_staffroll2
-* bgm_staffrollHD
+* Bgm_staffroll2 [Credits Roll]
+* bgm_staffrollHD [Credits Roll pt2]
 * Bgm_yukumo_pugy01
 * Bgm_yukumo_pugy02
 * Quest_clear [Red Stamp Quest Clear SFX]
-* Quest_faild [Wind sfx, quest fail]
-* Quest_retire [Wind sfx, quest abandon]
-* Warning [Warning sfx]
-* Bgm_1ochi [Quest Fail ost]
-* Bgm_3ochi [Quest Abandon ost]
-* Bgm_cheese_select [Selecting Food ost]
-* Bgm_cheese_start [Eating ost]
+* Quest_faild [Wind SFX, quest fail]
+* Quest_retire [Wind SFX, quest abandon]
+* Warning [Warning SFX]
+* Bgm_1ochi [Quest Fail OST]
+* Bgm_3ochi [Quest Abandon OST]
+* Bgm_cheese_select [Selecting Food OST]
+* Bgm_cheese_start [Eating OST]
 * Bgm_cheese_result [Food finished eating sfx]
-* Bgm_clear [Main quest Complete]
+* Bgm_clear [Main quest Complete OST]
 * Bgm_clear_amatsu
 * Bgm_find [Spotted Monster]
 * Bgm_find_loop
 * Bgm_find_named [Variant]
 * Bgm_kaiko_no
 * Bgm_kaiko_select
-* Bgm_kokoto_heroblade
+* Bgm_kokoto_heroblade [Pulling out Hero Sword in Kokoto OST]
 * Bgm_kokoto_pugy01
 * Bgm_kokoto_pugy02
 * bgm_MHX_Yukichan01
 * bgm_MHX_Yukichan02
-* Bgm_rankup [Increase Rank upgrade sfx]
-* Bgm_save_belna
-* Bgm_save_kokoto
-* Bgm_save_pokke
-* Bgm_save_yukumo 
-* Bgm_staffroll 
-* bgm_SubQClear [Subquest Complete sfx]
+* Bgm_rankup [Increase Rank upgrade SFX]
+* Bgm_save_belna [Bherna Bed Save]
+* Bgm_save_kokoto [Kokoto Bed Save]
+* Bgm_save_pokke [Pokke Bed Save]
+* Bgm_save_yukumo [Yukumo Bed Save]
+* Bgm_staffroll [Credits Roll]
+* bgm_SubQClear [Subquest Complete SFX]
 * bgm_Tougitaikai
 
 Arc/Player/Com
@@ -121,7 +136,7 @@ com.arc
 * F (female)
 * Vo (voice over)
 * Fs (?) Footstep sound
-* Arm (?)Arming/Reload sfx?
+* Arm (?) Arming/Reload sfx?
 Sound (realtime audio sfx)
 * Rt01_j01.arc Item_non.mca (unable to craft[?])
 * Rt01_j02.arc Item_gets.mca (picked up item)
