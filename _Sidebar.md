@@ -22,6 +22,7 @@
 
 ## Audio Modding
 
+  * [Audio Index](https://github.com/RTHKKona/MHGU-Modding/wiki/Audio-Index)
   * [Opus](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio)
   * [Mca/Adpcm](https://github.com/RTHKKona/MHGUModding/wiki/Mca_Adpcm-Audio)
 
