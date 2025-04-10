@@ -1,5 +1,7 @@
 # File Directory - Audio
 ### This section will showcase the current knowledge of audio file locations within MHGU.
+By Handburger
+
 
 * nativeNX/Sound/Bgm/Battle
   * Bgm_em_mid01 [Default Combat]
@@ -33,26 +35,26 @@
   * bgm_em072_Shagal [Shagaru Magala OST]
   * bgm_em077_Sellegios [Serregios OST]
   * bgm_em080_Dinobalde [Glavenus OST]
-  * bgm_em081_Cocotte
-  * bgm_em082_Yukumo
-  * bgm_em083_Pokke
-  * bgm_em084_Ostgaloa_Stinger
-  * bgm_em084_Ostgaloa_Stinger2
-  * bgm_em084_Ostgaloa01
-  * bgm_em084_Ostgaloa02
+  * bgm_em081_Cocotte [Astalos (?)]
+  * bgm_em082_Yukumo [Mitsuzune]
+  * bgm_em083_Pokke [Gammoth]
+  * bgm_em084_Ostgaloa_Stinger [?]
+  * bgm_em084_Ostgaloa_Stinger2 [?]
+  * bgm_em084_Ostgaloa01 [?]
+  * bgm_em084_Ostgaloa02 [?]
   * bgm_em086_Shinmain [Valstrax OST]
-  * bgm_em087_Lastboss1 [Ahtal-Ka]
-  * bgm_em087_Lastboss2 [Ahtal-Ka]
-  * bgm_em087_Lastboss3 [Ahtal-Ka]
-  * bgm_em087_Lastboss4_1 [Ahtal-Ka]
-  * bgm_em087_Lastboss4_2 [Ahtal-Ka]
+  * bgm_em087_Lastboss1 [Ahtal-Ka OST]
+  * bgm_em087_Lastboss2 [Ahtal-Ka OST]
+  * bgm_em087_Lastboss3 [Ahtal-Ka OST]
+  * bgm_em087_Lastboss4_1 [Ahtal-Ka OST]
+  * bgm_em087_Lastboss4_2 [Ahtal-Ka OST]
   * bgm_map**_bt [See below for naming scheme. Most map**_bt.opus are here. Of note is that 10, 15, 16, 18, 19, 20, 21 don't have one.]
 
 
-* Title
-  * Bgm_title (Title Theme)
-  * Bgm_download (DLC Download Theme)
-  * Map
+* /Title
+  * Bgm_title [Title Theme]
+  * Bgm_download [DLC Download Theme]
+  * /Map
     * V00 [Hunters Hub]
     * V01 [Bherna]
     * V02 [Kokoto]
@@ -89,10 +91,11 @@
     * Map 26d [ Fortress ]
     * Map 27d [ Forlorn Citadel ]
 
-Event
-Quest
-
-Village
+* Event
+  * /Quest/wav
+    * ??
+  * /Village/event_village/wav
+    * ??
 
 Com
 * Bgm_staffroll2 [Credits Roll]
@@ -129,22 +132,24 @@ Com
 * bgm_SubQClear [Subquest Complete SFX]
 * bgm_Tougitaikai
 
-Arc/Player/Com
-com.arc
-* M (male)
-* Vo (voice over)
-* F (female)
-* Vo (voice over)
+/Arc/Player/Com
+* /M (male)
+  * Vo (voice over)
+    * **.arc [1-20.arc are voices][51-54.arc are special]
+* /F (female)
+  * Vo (voice over)
+    * **.arc [1-20.arc are voices][51-54.arc are special]
 * Fs (?) Footstep sound
 * Arm (?) Arming/Reload sfx?
-Sound (realtime audio sfx)
-* Rt01_j01.arc Item_non.mca (unable to craft[?])
-* Rt01_j02.arc Item_gets.mca (picked up item)
-* Rt01_j03.arc Item_gets02.mca (picked up item alternative)
-* Rt01_j04.arc Katamari.mca (cheer)
-* Rt01_j05.arc Egg_get.mca (picked up egg)
-* Rt01_j06.arc Egg_lost.mca (dropped egg)
-* Rt01_j07.arc Mix.mca (combining items)
-* Rt01_j08.arc Fish_get.mca (fish get?)
-* Rt01_j09.arc Trophy.mca (congrats)
-* Rt01_j10.arc Retire.mca (blank)
+
+/Sound (realtime audio sfx)
+  * Rt01_j01.arc Item_non.mca (unable to craft[?])
+  * Rt01_j02.arc Item_gets.mca (picked up item)
+  * Rt01_j03.arc Item_gets02.mca (picked up item alternative)
+  * Rt01_j04.arc Katamari.mca (cheer)
+  * Rt01_j05.arc Egg_get.mca (picked up egg)
+  * Rt01_j06.arc Egg_lost.mca (dropped egg)
+  * Rt01_j07.arc Mix.mca (combining items)
+  * Rt01_j08.arc Fish_get.mca (fish get?)
+  * Rt01_j09.arc Trophy.mca (congrats)
+  * Rt01_j10.arc Retire.mca (blank)
