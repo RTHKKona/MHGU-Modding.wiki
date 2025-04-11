@@ -142,6 +142,26 @@ nativeNX/Arc/Player/Com
 * /F (female)
   * /Vo (voice over)
     * **.arc [1-20.arc are voices][51-54.arc are special]
+
+|Male (.mca) | Female (.mca) | Description | Extra Info |
+| -- | -- | -- | -- |
+|m*_00 | f*_00 | pained |  
+|m*_01 | f*_01 | more pained |  
+|m*_02 | f*_02 | big pained |  
+|m*_03 | f*_03 | attack grunt |  
+|m*_04 | f*_04 | attack grunt |  
+|m*_05 | f*_05 | big attack grunt |  
+|m*_05_rev | f*_05_rev | big attack reverb |  
+|m*_06 | f*_06 | grunt/pained |  
+|m*_07 | f*_07 | breath |  
+|m*_08 | f*_08 | breath |  
+|m*_09 | f*_09 | relief breath | (Overheat from no cool potion in hot region, loops) |
+|m*_10 | f*_10 | cough |  
+|m*_11 | f*_11 | cough |  
+|m*_12 | f*_12 | unused |  
+|m*_13 | f*_13 | unused |  
+
+
 * /Fs (?) Footstep sound
 * /Arm (?) Arming/Reload sfx?
 
@@ -164,3 +184,6 @@ nativeNX/arc/stage
   * hit_head_piyori [Impact Head Stunning SFX]
 * quest/shell/com.arc 
   * hit_head_piyori [Impact Head Stunning SFX]
+
+
+***
