@@ -23,6 +23,7 @@
 ## Audio/Video Modding
 
   * [Audio Index](https://github.com/RTHKKona/MHGU-Modding/wiki/Audio-Index)
+  * [Audio Files and Extensions](https://github.com/RTHKKona/MHGU-Modding/wiki/Audio-Files-And-Extensions)
   * [Mca/Adpcm SFX](https://github.com/RTHKKona/MHGUModding/wiki/Mca_Adpcm-Audio)
   * [Opus Music/SFX](https://github.com/RTHKKona/MHGUModding/wiki/Opus-Audio)
   * [CG/Video](https://github.com/RTHKKona/MHGU-Modding/wiki/CG-Video)
