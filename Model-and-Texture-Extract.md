@@ -1,22 +1,6 @@
 # WIP
 
-### Things we know
-* arc extraction is via kuriimu2
-* mod to gltf is via revillib
-* gltf to mod doesnt exist
-* mod to mod is with 3dsmax 2012 import/export tool 
-* tex to png is with kuriimu2 or noesis (with silvris' python script) or a megaman11 script I found for quickbms
-* png to tex doesn't exist (?)
-* tex to tex(modded) is with kuriimu2 direct import with png
-* lmt is visible through 2017 predatorcz 3dsmax tool (but no exporter)
-
-### Things to learn
-* gltf/glb to mod
-* mrl editing (?)
-* native png to tex
-* gltf/glb to lmt
 ***
-
 
 ## Getting Models
 
@@ -47,5 +31,20 @@ Enemies will be within arc/enemy/, weapons will be within their own sub-folder /
 * 7. Open Kuriimu2 and navigate to relevant arc, replace the .tex with the .png with an import. A green bar at the bottom should fill to show conversion.
 * 8. Save your modified .arc, place into game
 
+***
 
+### Things we know
+* arc extraction is via kuriimu2
+* mod to gltf is via revillib
+* gltf to mod doesnt exist
+* mod to mod is with 3dsmax 2012 import/export tool 
+* tex to png is with kuriimu2 or noesis (with silvris' python script) or a megaman11 script I found for quickbms
+* png to tex doesn't exist (?)
+* tex to tex(modded) is with kuriimu2 direct import with png
+* lmt is visible through 2017 predatorcz 3dsmax tool (but no exporter)
 
+### Things to learn
+* gltf/glb to mod
+* mrl editing (?)
+* native png to tex
+* gltf/glb to lmt
