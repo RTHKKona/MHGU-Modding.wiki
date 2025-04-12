@@ -1,4 +1,4 @@
-## CG/Video Modding
+## CG Video Modding
 ### Eligible Files
 * You can replace all of the mp4 files located in the /nativeNX/movie/. Although there doesn’t seem to be any checks for filesize, I assume you are able to fit in any sized mp4 file within that directory. Regardless, here is the full list of all of the mp4 files within MHGU, with their file names and rough descriptions.
 #### Description of CG/Video Labelling
