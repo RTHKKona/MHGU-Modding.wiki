@@ -1,6 +1,6 @@
 # Greatsword (w00)
 
-| Weapon Name | Weapon ID | Model Path | Link |
+| Weapon Name | Model Weapon ID | Model Path | Link |
 |-------------|-----------|------------|------|
 | Jawblade | two001 | /arc/weapon/w00/ | [Link](https://mhgu.kiranico.com/weapon/4a854) |
 | Ravager Blade | two002 | /arc/weapon/w00/ | [Link](https://mhgu.kiranico.com/weapon/48964) |
