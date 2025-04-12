@@ -5,6 +5,7 @@
 ## Getting Started
 <list>
 
+  * [Help! I don't know what to do](https://github.com/RTHKKona/MHGU-Modding/wiki/Help!)
   * [Unpacking romfs](https://github.com/RTHKKona/MHGUModding/wiki/Unpacking-romfs)
   * [Tools List](https://github.com/RTHKKona/MHGUModding/wiki/Tools-List)
 
