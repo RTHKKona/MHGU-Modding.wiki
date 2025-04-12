@@ -83,4 +83,8 @@
   * [Palico IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Palico-IDs)
 </details>
 
-
+## Future Plans and Research
+<Research>
+  
+  * [Upcoming and Future](https://github.com/RTHKKona/MHGU-Modding/wiki/Upcoming-Future)
+</Research>
