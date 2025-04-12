@@ -15,3 +15,6 @@
 ##### Ways to Listen
 * vgmstream - able to listen to it online and export as mp3
 * XMPlayer with vgmstream - listen to files offline
+
+#### .stqr
+* .stqr are the index of .opus files which include the filesize of .opus files in bytes, the loop start and end in samples and sample rate in Hz.
