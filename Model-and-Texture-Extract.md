@@ -20,18 +20,21 @@
 
 ## Getting Models
 
-* 1. Get romfs
-* 2. Use Kuriimu2 to extract arc with the MT ARC plugin within kuriimu
-* 3. Copy your original arc file containing what you want. 
-
-***
-
 Enemies will be within arc/enemy/, weapons will be within their own sub-folder /arc/weapon/w**/, armour pieces are in /arc/player/com/(gender)/(number of armour), hair is in /(gender)/
 
 ***
 
-* 4. .mod files are models, .mrl are material data files, .lmt are animations
-* 5. ???
+* Get a copy of MHGU romfs. Ryujinx and Yuzu are able to extract it from the mhgu nsp if you right-click the game.
+* Install [.Net Desktop Runtime 3.1.6](https://dotnet.microsoft.com/en-us/download/dotnet/3.1) and[ Kuriimu2](https://github.com/FanTranslatorsInternational/Kuriimu2/releases/).
+* Locate the model you want to extract. In this example I will be using Barioth's model as the .mod I want to be extracting. Mine was in romfs/nativeNX/arc/enemy/em042_00.arc.
+* Drag the .arc file that we will be extracting into Kuriimu2's menu. You will then open the plugin MT_Framework and the MT ARC as prompted.
+* Click through and navigate to the .mod file, usually nested far in. Mine was em042_00.arc/enemy/em042/em042_00/mod/em042_00.mod
+* Right click the directory in which you found the file and click Extract. Now navigate to the location where you extracted the folder.
+* Download and open the folder for [RevilLib](https://github.com/PredatorCZ/RevilLib/releases) GUI.
+* Open both your folder with the .mod and the Revillib folder that contains many .cmd files.
+* Drag your .mod file onto the mod_to_gltf.cmd file to convert your .mod into gltf/glb.
+* Import the gltf/glb into Blender (any version)
+* You have successfully acquired the model! Hurray!
 
 ## Getting Textures
 
