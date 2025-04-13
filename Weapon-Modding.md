@@ -3,7 +3,7 @@ Ported from GReinoso96, Aradi147's XXModding. Much Appreciated! [Link](https://g
 ## Weapon IDs
   > Credit to Jeck95
 
-*  00 | Greatsword
+* 00 | Greatsword
 * 01 | Sword and Shield
 * 02 | Hammer
 * 03 | Lance
