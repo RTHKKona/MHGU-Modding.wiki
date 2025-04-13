@@ -1,4 +1,4 @@
-_Written by WeeScottishMan with help from HandBurger, DBouken, Poto, Apai amazing Google docs page found [here](https://docs.google.com/document/d/1aGp3sEFkZtsGbRmVzi74aAgVUaS8VWPrai0m4ZGWWnU/edit?tab=t.0)_
+_Written by WeeScottishMan with help from HandBurger, DBouken, Poto, Apai's amazing Google docs page found [here](https://docs.google.com/document/d/1aGp3sEFkZtsGbRmVzi74aAgVUaS8VWPrai0m4ZGWWnU/edit?tab=t.0)_
 
 ## Tools Required
 
