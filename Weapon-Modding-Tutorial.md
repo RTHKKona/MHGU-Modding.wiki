@@ -59,7 +59,7 @@ HxD Column | Length | Description | Possible values
 
 We are now going to find the Yukumo Cutter SnS in this file, we will do this with the Model ID.
 
-You can find the model ID here [Weapon ID's](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-IDs) in the SnS page under the Yukumo Cutter. The model ID found is **one164**. We need to convert this model ID to hex which converted is **A4**.
+You can find the model ID [here](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-IDs) in the SnS page under the Yukumo Cutter. The model ID found is **one164**. We need to convert this model ID to hex which converted is **A4**.
 
 We then want to go into HxD and hit Ctrl+F to search go into the hex value tab, select search direction to all, type in the **A4** and click search all. At the bottom there will be search results and in these results you want to find the first **A4** that appears in the **0C** column. 
 
