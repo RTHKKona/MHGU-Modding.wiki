@@ -41,12 +41,13 @@
   * [Monster Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/Monster-Modding)
 </monster>
 
-## Armour and Weapon Modding
+## Armour Modding
 <armour>
 
   * [Armour Modding](https://github.com/RTHKKona/MHGUModding/wiki/Armour-Modding)
 </armour>
 
+## Weapon Modding
 <weapon>
 
   * [Weapon Modding](https://github.com/RTHKKona/MHGUModding/wiki/Weapon-Modding)
@@ -54,7 +55,7 @@
   * [Weapon Modding Tutorial](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-Modding-Tutorial)
 </weapon>
 
-## General Game Modding
+### General Game Modding
 <general>
 
   * [General Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/General-Modding)
