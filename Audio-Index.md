@@ -76,7 +76,7 @@ nativeNX/Sound/Bgm
     * Map 8d [ Volcano ]
     * Map 9d [ Arena ]
     * Map 10d [ V. Slayground ]
-    * Map 11d [ Ancient Steppe ]
+    * Map 11d [ Ancestral Steppe ]
     * Map 12d [ Volcanic Hollow ]
     * Map 13d [ Primal Forest ]
     * Map 14d [ Frozen Seaway ]
