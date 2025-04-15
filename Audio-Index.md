@@ -57,7 +57,7 @@ nativeNX/Sound/Bgm
 * /Title
   * Bgm_title [Title Theme]
   * Bgm_download [DLC Download Theme]
-  * /Map
+* /Map
     * V00 [ Hunters Hub ]
     * V01 [ Bherna Village ]
     * V02 [ Kokoto Village ]
