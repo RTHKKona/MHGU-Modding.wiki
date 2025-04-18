@@ -27,7 +27,7 @@ Enemies will be within arc/enemy/, weapons will be within their own sub-folder /
 * 3. Copy your original arc file containing what you want. 
 * 4. Open .tex files with Noesis[with Silvris python script] OR Kuriimu2 embedded viewer OR Megaman 11 QuickBMS script
 * 5. Export as PNG
-* 6. Edit as PNG
+* 6. Edit as PNG. Open with Gimp and click on Colors > Components > Decompose > Change the Color Model to RGBA > Hide Alpha Layer. Edit the PNG, make alpha layer visible and export out PNG.
 * 7. Open Kuriimu2 and navigate to relevant arc, replace the .tex with the .png with an import. A green bar at the bottom should fill to show conversion.
 * 8. Save your modified .arc, place into game
 
