@@ -14,4 +14,4 @@ Here's what currently is possible:
 Here's what we want to find:
 * Spawn Monsters in any area
 * Change AI (cmd_tbl)
-* 
+* Make New Monsters
