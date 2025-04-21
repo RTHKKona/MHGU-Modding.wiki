@@ -1,11 +1,12 @@
 # **Primary Tools**
 * Kuriimu2
-  > [Kuriimu2 Download](https://github.com/FanTranslatorsInternational/Kuriimu2/releases/) Used for .arc opening, some .tex previews, .arc recompression. You will need .Net Desktop Runtime 3.1.6 to run this! [Here](https://dotnet.microsoft.com/en-us/download/dotnet/3.1)
+  > [Kuriimu2 Download](https://github.com/FanTranslatorsInternational/Kuriimu2/releases/) Used for .arc opening, .tex export, .arc recompression. You will need .Net Desktop Runtime 3.1.6 to run this! [Here](https://dotnet.microsoft.com/en-us/download/dotnet/3.1)
 * Latest Python 3.*
   > [Python Download](https://www.python.org/downloads/) Needed for some programs.
   > Some programs require 2.7 (dasding mhtools)
 * 010 Editor/HxD
-  > [HxD Download](https://mh-nexus.de/en/downloads.php?product=HxD20) Needed for editing hexcode directly/applying templates onto data
+  > [HxD Download](https://mh-nexus.de/en/downloads.php?product=HxD20) Needed for editing hexcode directly
+  > 010 Editor is recommended for applying templates onto data
 * Switch Emulator/Modded Switch
   > Required for using mods in any capacity.
   > We will not be providing these for piracy concerns.
@@ -26,6 +27,10 @@
   > [Revillib Github](https://github.com/PredatorCZ/RevilLib)
 * RevilMax
   > [RevilMax](https://github.com/PredatorCZ/RevilMax) used for lmt files for MT Framework
+
+## Textures
+* Adobe Photoshop/Gimp
+  > Needed for removing the alpha layer from png, and editing
 
 # Custom Quests
 * MHGUQuestEditor (Fexty)
