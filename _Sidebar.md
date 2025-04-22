@@ -34,6 +34,7 @@
 <model>
 
   * [Model and Texture Extraction](https://github.com/RTHKKona/MHGU-Modding/wiki/Model-and-Texture-Extract)
+  * [Map Textures](https://github.com/RTHKKona/MHGU-Modding/wiki/Map-Textures)
 </model>
 
 ## Monster Modding
