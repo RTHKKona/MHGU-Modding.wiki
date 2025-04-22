@@ -16,7 +16,8 @@
 
   <gameplay>
 
-  > [Savedata, Gameplay, and You](https://github.com/RTHKKona/MHGU-Modding/wiki/SaveData,-Gameplay,-and-You)
+  * [Savedata, Gameplay, and You](https://github.com/RTHKKona/MHGU-Modding/wiki/SaveData,-Gameplay,-and-You)
+  * [Cheat Codes](https://github.com/RTHKKona/MHGU-Modding/wiki/Cheat-Codes)
   </gameplay>
 
 ***
@@ -75,16 +76,12 @@
 </item>
 
 ## IDs
-<details>
-  <summary>Various file/ingame IDs</summary>
-
   * [Item IDs](https://github.com/RTHKKona/MHGUModding/wiki/Item-IDs)
   * [Monster IDs](https://github.com/RTHKKona/MHGUModding/wiki/Monster-IDs)
   * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
   * [Skill IDs](https://github.com/RTHKKona/MHGUModding/wiki/Skill-IDs)
   * [Weapon IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-IDs)
   * [Palico IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Palico-IDs)
-</details>
 
 ## Future Plans and Research
 <Research>
