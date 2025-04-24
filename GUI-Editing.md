@@ -29,4 +29,5 @@ In-quest UI is split across many gui files. You can find most of them in eng\GUI
 * Tree Viewer is basically where you'll be doing most editing. It displays the entire instance, animation, and object hierarchy as it is represented in-game
 
 ## Tutorial 
-> Check out this [Video/Tutorial](https://www.youtube.com/watch?v=HiXKYBdg-Kw) for more information.
+* Check out this [Video/Tutorial](https://www.youtube.com/watch?v=HiXKYBdg-Kw) for more information.
+* Open up the preview window with View > Preview OR CTRL-SHIFT-P
