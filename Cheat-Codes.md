@@ -29,9 +29,10 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 04000000 00140C48 E3510002
 ```
 
-** FPS Mods
+## FPS Mods
 * **Description**: Increases FPS
 * **Author**: masagrator
+* **Compatibility with**: Ryujinx
 ```
 [60 FPS]
 58000000 018A6210 
@@ -39,7 +40,7 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 64000000 00000000 42700000 
 ```
 ```
-[120 FPS] (Unknown Writer)
+[120 FPS] 
 58000000 018A6210
 78000000 0000243C
 64000000 00000000 42F00000
