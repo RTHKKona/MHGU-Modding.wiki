@@ -45,10 +45,11 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 64000000 00000000 42F00000
 ```
 
-## Mark Boss (works in Ryujinx)
+## Mark Boss
 * **Author**: Unknown
 * **Compatibility with**: Ryujinx
 ```
+[Mark Boss]
 04000000 0061CC94 E3A00001
 ```
 
@@ -56,5 +57,6 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 * **Author**: Unknown
 * **Compatibility with**: Ryujinx
 ```
+[Automatically Display Map]
 04000000 0061BAD0 E1A00000
 ```
