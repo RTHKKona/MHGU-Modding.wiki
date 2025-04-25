@@ -2,6 +2,7 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 
 ## Blademaster/Gunner Armor Transmog
 * **Description:** Allows transmog between blademaster and gunner armor.
+* **Compatibility with**: Ryujinx
 * **Author**: Fexty
 ```
 [Blademaster/Gunner Armor Transmog]
@@ -12,6 +13,7 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 ## Weapon Transmog
 * **Description**: Allows transmogrifying weapons in addition to armor.
 * **Author**: Fexty (Based on a 3DS code by Haruto)
+* **Compatibility with**: Ryujinx
 * **Notes:**
   - Doing weapon transmog doesn't cost any zenny/materials
   - When doing weapon transmog on an insect glaive, swap the kinsect to a dummy one first, as doing the transmog will delete the attached kinsect.
@@ -25,4 +27,34 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 04000000 00140C20 E3520015
 04000000 00140C44 E2411016
 04000000 00140C48 E3510002
+```
+
+** FPS Mods
+* **Description**: Increases FPS
+* **Author**: masagrator
+```
+[60 FPS]
+58000000 018A6210 
+78000000 0000243C 
+64000000 00000000 42700000 
+```
+```
+[120 FPS] (Unknown Writer)
+58000000 018A6210
+78000000 0000243C
+64000000 00000000 42F00000
+```
+
+## Mark Boss (works in Ryujinx)
+* **Author**: Unknown
+* **Compatibility with**: Ryujinx
+```
+04000000 0061CC94 E3A00001
+```
+
+## Auto Display Map
+* **Author**: Unknown
+* **Compatibility with**: Ryujinx
+```
+04000000 0061BAD0 E1A00000
 ```
