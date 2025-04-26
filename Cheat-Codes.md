@@ -28,9 +28,13 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 ```
 
 ## FPS Mods
-* **Description**: Increases FPS
+* **Description**: Changes the FPS cap
 * **Author**: masagrator
-
+* **Notes**: To change the FPS, just replace the last `42700000` with the [IEEE-754](https://en.wikipedia.org/wiki/IEEE_754) representation of your desired framerate. Some example values:
+  * 120: `42F00000`
+  * 144: `43100000`
+  * 165: `43250000`
+  * 240: `43700000`
 ```
 [60 FPS]
 58000000 018A6210 
