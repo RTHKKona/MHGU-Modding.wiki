@@ -1,10 +1,11 @@
 # Editing Map Textures
 
 ### Location of files: 
-> (Wide map) ~/romfs/nativeNX/eng/arc/stage/map_com/m(number)_eng.arc
->
-> (Zoomed In) ~/romfs/nativeNX/eng/arc/stage/mapUI/m(number)d/a(number)_ui_eng.arc
->
+``` 
+(Wide map) ~/romfs/nativeNX/eng/arc/stage/map_com/m**_eng.arc
+
+(Zoomed In) ~/romfs/nativeNX/eng/arc/stage/mapUI/m**d/a**_ui_eng.arc
+```
 
   * Map 1d/n [ Jurassic Frontier ]
   * Map 2d/n [ Verdant Hills ]
