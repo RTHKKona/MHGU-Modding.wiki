@@ -60,60 +60,73 @@ nativeNX/Sound/Bgm
 * /Map
     * V00 [ Hunters Hub ]
       * wav/bgm_v00.opus
+      * bgm_v07.stqr
     * V01 [ Bherna Village ]
       * wav/bgm_v01.opus
       * wav/bgm_v01_demo.opus
+      * bgm_v01.stqr
     * V02 [ Kokoto Village ]
       * wav/bgm_v02.opus
       * wav/bgm_v02_demo.opus
+      * bgm_v02.stqr
     * V03 [ Pokke Village ]
       * wav/bgm_v03.opus
       * wav/bgm_v03_demo.opus
+      * bgm_v03.stqr
     * V04 [ Yukumo Village ]
       * wav/bgm_v04.opus
       * wav/bgm_v04_demo.opus
+      * bgm_v04.stqr
     * V05 [ Palico Ranch ]
       * wav/bgm_v05.opus
+      * bgm_v05.stqr
     * V06 [ Soaratorium ]
       * wav/bgm_v06.opus
       * wav/bgm_v06_02.opus [Alternative Soaratorium (right before Valstrax)]
+      * bgm_v06.stqr
     * V07 [ G-Rank Hub ]
-      * wav/bgm_v07.opus
       * wav/bgm_v07_01.opus
-      * wav/bgm_v07_01.opus
-      * wav/bgm_v07_01.opus
-      * wav/bgm_v07_01.opus
-      * wav/bgm_v07_01.opus
-      * wav/bgm_v07_01.opus
-      * wav/bgm_v07_01.opus
-      * wav/bgm_v07_01.opus
+      * wav/bgm_v07_02.opus
+      * wav/bgm_v07_03.opus
+      * wav/bgm_v07_04.opus
+      * wav/bgm_v07_05.opus
+      * wav/bgm_v07_06.opus
+      * wav/bgm_v07_07.opus
+      * wav/bgm_v07_08.opus
+      * wav/bgm_v07_09.opus
+      * wav/bgm_v07_10.opus
+      * wav/bgm_v07_11.opus
+      * wav/bgm_v07_12.opus
+      * wav/bgm_v07_13.opus
+      * wav/bgm_LastBossEvent.opus
+      * bgm_v07.stqr
     * Map 1d/n [ Jurassic Frontier ]
     * Map 2d/n [ Verdant Hills ]
     * Map 3d/n [ Arctic Ridge ]
     * Map 4d/n [ Mountain Peaks ]
-    * Map 5d [ Dunes ]
-    * Map 6d [ Deserted Island ]
-    * Map 7d [ Marshlands ]
-    * Map 8d [ Volcano ]
-    * Map 9d [ Arena ]
-    * Map 10d [ V. Slayground ]
-    * Map 11d [ Ancestral Steppe ]
-    * Map 12d [ Volcanic Hollow ]
-    * Map 13d [ Primal Forest ]
-    * Map 14d [ Frozen Seaway ]
-    * Map 15d [ F Slayground ]
-    * Map 16d [ Sanctuary ]
-    * Map 17d [ Forlorn Arena ]
-    * Map 18d [ S Pinnacle ]
-    * Map 19d [ Ingle Isle ]
-    * Map 20d [ Polar Field ]
-    * Map 21d [ Wyvern’s End ]
-    * Map 22d [ Desert ]
-    * Map 23d [ Jungle ]
-    * Map 24d [ Ruined Pinnacle ]
-    * Map 25d [ Castle Schrade ]
-    * Map 26d [ Fortress ]
-    * Map 27d [ Forlorn Citadel ]
+    * Map 5d   [ Dunes ]
+    * Map 6d   [ Deserted Island ]
+    * Map 7d   [ Marshlands ]
+    * Map 8d   [ Volcano ]
+    * Map 9d   [ Arena ]
+    * Map 10d  [ V. Slayground ]
+    * Map 11d  [ Ancestral Steppe ]
+    * Map 12d  [ Volcanic Hollow ]
+    * Map 13d  [ Primal Forest ]
+    * Map 14d  [ Frozen Seaway ]
+    * Map 15d  [ F Slayground ]
+    * Map 16d  [ Sanctuary ]
+    * Map 17d  [ Forlorn Arena ]
+    * Map 18d  [ S Pinnacle ]
+    * Map 19d  [ Ingle Isle ]
+    * Map 20d  [ Polar Field ]
+    * Map 21d  [ Wyvern’s End ]
+    * Map 22d  [ Desert ]
+    * Map 23d  [ Jungle ]
+    * Map 24d  [ Ruined Pinnacle ]
+    * Map 25d  [ Castle Schrade ]
+    * Map 26d  [ Fortress ]
+    * Map 27d  [ Forlorn Citadel ]
 
 * /Event
   * /Quest/wav
