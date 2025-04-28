@@ -59,13 +59,34 @@ nativeNX/Sound/Bgm
   * Bgm_download [DLC Download Theme]
 * /Map
     * V00 [ Hunters Hub ]
+      * wav/bgm_v00.opus
     * V01 [ Bherna Village ]
+      * wav/bgm_v01.opus
+      * wav/bgm_v01_demo.opus
     * V02 [ Kokoto Village ]
+      * wav/bgm_v02.opus
+      * wav/bgm_v02_demo.opus
     * V03 [ Pokke Village ]
+      * wav/bgm_v03.opus
+      * wav/bgm_v03_demo.opus
     * V04 [ Yukumo Village ]
+      * wav/bgm_v04.opus
+      * wav/bgm_v04_demo.opus
     * V05 [ Palico Ranch ]
+      * wav/bgm_v05.opus
     * V06 [ Soaratorium ]
+      * wav/bgm_v06.opus
+      * wav/bgm_v06_02.opus [Alternative Soaratorium (right before Valstrax)]
     * V07 [ G-Rank Hub ]
+      * wav/bgm_v07.opus
+      * wav/bgm_v07_01.opus
+      * wav/bgm_v07_01.opus
+      * wav/bgm_v07_01.opus
+      * wav/bgm_v07_01.opus
+      * wav/bgm_v07_01.opus
+      * wav/bgm_v07_01.opus
+      * wav/bgm_v07_01.opus
+      * wav/bgm_v07_01.opus
     * Map 1d/n [ Jurassic Frontier ]
     * Map 2d/n [ Verdant Hills ]
     * Map 3d/n [ Arctic Ridge ]
