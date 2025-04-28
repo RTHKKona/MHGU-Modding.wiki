@@ -14,7 +14,7 @@
 ## Audio
 * Handburger Modkit - IFRIT
   > [IFRIT Github Page](https://github.com/RTHKKona/HBMK-IFRIT) ; [HBMK-IFRIT](https://gamebanana.com/tools/17846) Used for .opus and .mca creation and modification. 
-* Audacity
+* Audacity ; ffmpeg
   > For working with .wav files and finding sample values, loop start and end points. 
 
 ## Models
