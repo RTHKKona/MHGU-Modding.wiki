@@ -31,6 +31,10 @@
 * RevilMax
   > [RevilMax](https://github.com/PredatorCZ/RevilMax) used for lmt files for MT Framework
 
+## Text
+* GMD Library and Parsing
+  > Beeequeue's [gmd tool](https://github.com/beeequeue/gmd) is a library for parsing and serializing GMD files for the MT Framework engine, specifically for MHGU.
+
 ## Textures
 * Adobe Photoshop/Gimp
   > Needed for removing the alpha layer from png, and editing
