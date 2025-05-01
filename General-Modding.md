@@ -8,9 +8,12 @@ These files contain most data relating to melee attacks. First open the wxx.arc 
 Now you can open the file with a hex editor, I recommend setting the bytes per row to 56 as that’s how long each entry is.
 
 The values you care about are:
+* Hitbox Starting Frames (+0, byte)
+* Hitbox Ending Frames (+2, byte)
 * Motion Value (+4, byte)
 * Damage Type (+12, byte, 01 is blunt and 02 is sever)
-* KO (+34, byte)
+* Hunter Art Flag (+15, byte)
+* KO (+34, byte, )
 * Weapon Gauge Generation (+38, byte, LS Aura, DB Demon Gauge, CB Phials, and Prowler Support Gauge) Only affects on-hit generation, not on use (LS spirit slashes or SA sword attacks)
 * Exhaust (+39, byte)
 * Ailment Modifier (+40, float32)
