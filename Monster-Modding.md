@@ -16,3 +16,4 @@ Here's what we want to find:
 * Change AI (cmd_tbl)
 * Make New Monsters
 * Edit Monster-specific speed (non-rage)
+* What .fup files are and what purpose do they serve
