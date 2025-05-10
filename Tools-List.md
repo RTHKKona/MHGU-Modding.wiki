@@ -1,8 +1,13 @@
 # **Primary Tools**
 * Kuriimu2
-  > [Kuriimu2 Download](https://github.com/FanTranslatorsInternational/Kuriimu2/releases/) Used for .arc opening, .tex export, .arc recompression. You will need .Net Desktop Runtime 3.1.6 to run this! [Here](https://dotnet.microsoft.com/en-us/download/dotnet/3.1)
+  > [Kuriimu2 Download](https://github.com/FanTranslatorsInternational/Kuriimu2/releases/) 
   > 
-  > [BurgerSoftware Kuriimu2 Fork](https://github.com/RTHKKona/BurgerSoftware) I made a Python fork specifically with what I wanted from Kuriimu2. Do note that the actual .arc decompression and almost all of the actual processing was directly from Kuriimu2 and I do not take credit for that. The only things I added were the dark mode, hex editor, and highly improved batch injection/extraction functionality.  
+  > Used for .arc opening, .tex export, .arc recompression. You will need .Net Desktop Runtime 3.1.6 to run this! [Here](https://dotnet.microsoft.com/en-us/download/dotnet/3.1)
+  > 
+  > [SaladSoftware Kuriimu2 Fork](https://github.com/RTHKKona/SaladSoftware)
+  > 
+  > I made a Python fork specifically with what I wanted from Kuriimu2. 
+  > Do note that the actual .arc decompression and all of the actual processing was directly from Kuriimu2 and I do not take credit for that. The only things I added were the dark mode, hex editor, and highly improved batch injection/extraction functionality, and UI.  
   >
 * Latest Python 3.*
   > [Python Download](https://www.python.org/downloads/) Needed for some programs.
