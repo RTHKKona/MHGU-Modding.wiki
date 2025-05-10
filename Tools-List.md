@@ -7,7 +7,7 @@
   > [SaladSoftware Kuriimu2 Fork](https://github.com/RTHKKona/SaladSoftware)
   > 
   > I made a Python fork specifically with what I wanted from Kuriimu2. 
-  > Do note that the actual .arc decompression and all of the actual processing was directly from Kuriimu2 and I do not take credit for that. The only things I added were the dark mode, hex editor, and highly improved batch injection/extraction functionality, and UI.  
+  > Do note that the actual .arc decompression and all of the actual processing was directly from Kuriimu2 and I do not take credit for that. The only things I added were the dark mode, highly-improved batch injection/extraction functionality, a log to view the backend, and UI.  
   >
 * Latest Python 3.*
   > [Python Download](https://www.python.org/downloads/) Needed for some programs.
