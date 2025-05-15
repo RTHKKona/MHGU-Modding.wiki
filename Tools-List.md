@@ -4,7 +4,7 @@
   > 
   > Used for .arc opening, .tex export, .arc recompression. You will need .Net Desktop Runtime 3.1.6 to run this! [Here](https://dotnet.microsoft.com/en-us/download/dotnet/3.1)
   > 
-  > [SaladSoftware Kuriimu2 Fork](https://github.com/RTHKKona/SaladSoftware)
+  > [SaladSoftware Kuriimu2 Fork](https://github.com/RTHKKona/SaladSoftware) Or [SaladSoftware exe (on GameBanana)](https://gamebanana.com/tools/19745)
   > 
   > I made a Python fork specifically with what I wanted from Kuriimu2. 
   > Do note that the actual .arc decompression and all of the actual processing was directly from Kuriimu2 and I do not take credit for that. The only things I added were the dark mode, highly-improved batch injection/extraction functionality, a log to view the backend, and UI.  
