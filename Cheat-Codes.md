@@ -42,6 +42,15 @@ Various Cheat Codes for the game. Codes **always** target game version `1.4.0` u
 64000000 00000000 42700000 
 ```
 
+240 FPS
+```
+[240 FPS]
+04100000 040208B4 00000000
+58000000 018A6210
+78000000 0000243C
+64000000 00000000 43700000
+```
+
 ## Mark Boss
 * **Author**: Unknown
 
