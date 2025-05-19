@@ -85,20 +85,22 @@ nativeNX/Sound/Bgm
       * wav/bgm_v06_02.opus [Alternative Soaratorium (right before Valstrax)]
       * bgm_v06.stqr
     * V07 [ G-Rank Hub ]
-      * wav/bgm_v07_01.opus
-      * wav/bgm_v07_02.opus
-      * wav/bgm_v07_03.opus
-      * wav/bgm_v07_04.opus
-      * wav/bgm_v07_05.opus
-      * wav/bgm_v07_06.opus
-      * wav/bgm_v07_07.opus
-      * wav/bgm_v07_08.opus
-      * wav/bgm_v07_09.opus
-      * wav/bgm_v07_10.opus
-      * wav/bgm_v07_11.opus
-      * wav/bgm_v07_12.opus
-      * wav/bgm_v07_13.opus
+      * wav/bgm_v07_01.opus [Hunters' Pub #1]
+      * wav/bgm_v07_02.opus [Hunters' Pub #2]
+      * wav/bgm_v07_03.opus [Hunters' Pub #3]
+      * wav/bgm_v07_04.opus [Hunters' Pub #4]
+      * wav/bgm_v07_05.opus [Kokoto Hunters Hub]
+      * wav/bgm_v07_06.opus [Pokke Hunters Hub]
+      * wav/bgm_v07_07.opus [Yukumo Baths]
+      * wav/bgm_v07_08.opus [Bherna Hunters Hub]
+      * wav/bgm_v07_09.opus [TraBelna Catalina]
+      * wav/bgm_v07_10.opus [TraBelna Felicity]
+      * wav/bgm_v07_11.opus [MH Gen U Ending]
+      * wav/bgm_v07_12.opus []
+      * wav/bgm_v07_13.opus [Proof of a Hero CatalinaFelicity]
       * wav/bgm_LastBossEvent.opus
+      * wav/v07a00.opus [Background noise G Hub]
+      * wav/v07a01.opus [Background noise G Hub]
       * bgm_v07.stqr
     * Map 1d/n [ Jurassic Frontier ]
     * Map 2d/n [ Verdant Hills ]
