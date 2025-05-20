@@ -151,7 +151,7 @@ nativeNX/Sound/Bgm
   * Bgm_cheese_start [Eating OST]
   * Bgm_cheese_result [Food finished eating sfx]
   * Bgm_clear [Main quest Complete OST]
-  * Bgm_clear_amatsu
+  * Bgm_clear_amatsu [Amatsu Defeated Clear BGM]
   * Bgm_find [Spotted Monster]
   * Bgm_find_loop
   * Bgm_find_named [Variant]
