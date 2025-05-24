@@ -21,7 +21,7 @@ nativeNX/Sound/Bgm
   * bgm_em018_Yiangaruga [Yian Garuga OST]
   * bgm_em023_Rajang [Rajang OST]
   * bgm_em024_Daola [Kushala Daora OST]
-  * bgm_em025_Ohnazuchi
+  * bgm_em025_Ohnazuchi [Chameleos OST]
   * bgm_em027_Teo [Teostra OST]
   * bgm_em032_Tigrex [Tigrex OST]
   * bgm_em033_Akantor [Akantor OST]
