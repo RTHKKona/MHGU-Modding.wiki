@@ -26,9 +26,9 @@ nativeNX/Sound/Bgm
   * bgm_em032_Tigrex [Tigrex OST]
   * bgm_em033_Akantor [Akantor OST]
   * bgm_em037_Nargacuga [Nargacuga OST]
-  * bgm_em038_Ukambas
+  * bgm_em038_Ukambas [Ukanlos OST]
   * bgm_em043_Eviljho [Deviljho OST]
-  * bgm_em050_Albatorion
+  * bgm_em050_Albatorion [Alatreon OST]
   * bgm_em057_Zinogre [Zinogre OST]
   * bgm_em058_Amatsu01 [Amatsu OST]
   * Bgm_em058_amatsu02 [Amatsu OST 2]
@@ -96,8 +96,8 @@ nativeNX/Sound/Bgm
       * wav/bgm_v07_09.opus [TraBelna Catalina]
       * wav/bgm_v07_10.opus [TraBelna Felicity]
       * wav/bgm_v07_11.opus [MH Gen U Ending]
-      * wav/bgm_v07_12.opus []
-      * wav/bgm_v07_13.opus [Proof of a Hero CatalinaFelicity]
+      * wav/bgm_v07_12.opus [Kawaii Airou (Arrangement)]
+      * wav/bgm_v07_13.opus [Mark of a Hero (Arrangement)]
       * wav/bgm_LastBossEvent.opus
       * wav/v07a00.opus [Background noise G Hub]
       * wav/v07a01.opus [Background noise G Hub]
