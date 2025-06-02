@@ -69,7 +69,7 @@ Palico skill and moves costs
 
 * For skills each entry is 11 bytes.	 
 * ID (+0, byte)
-* Cost (+7, byte)
+* Cost (+5, byte)
 
 * For moves each entry is 24 bytes.
 * ID (+0, byte)
