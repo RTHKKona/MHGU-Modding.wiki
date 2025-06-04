@@ -12,3 +12,7 @@
   * Silverjolteon's [MHGU Save Manager](https://silverjolteon.github.io/MHGU/save-manager/index.html)
   * Dawnshifter's [MHXX Switch Save Editor](https://github.com/Dawnshifter/MHXXSwitchSaveEditor)
 * AlexanderLance's [MHGU-MHXX-Save-Converter-Script](https://github.com/Alexander-Lancellott/MHGU-MHXX-Save-Converter-Script)
+
+## Ultra-wide Screen Mods
+* Fl4sh's [collection of graphics mods](https://github.com/Fl4sh9174/Switch-Ultrawide-Mods/blob/main/MONSTER%20HUNTER%20GENERATIONS%20ULTIMATE%20%5B0100770008DD8000%5D%5BUS%5D%5Bmods%5D.zip)
+> Includes 21:9 ; 3840x2160 ; 3440x1440 ; 2560x1440
