@@ -98,7 +98,7 @@ nativeNX/Sound/Bgm
       * wav/bgm_v07_11.opus [MH Gen U Ending]
       * wav/bgm_v07_12.opus [Kawaii Airou (Arrangement)]
       * wav/bgm_v07_13.opus [Mark of a Hero (Arrangement)]
-      * wav/bgm_LastBossEvent.opus
+      * wav/bgm_LastBossEvent.opus [Altal-ka Tease Theme (one-time)]
       * wav/v07a00.opus [Background noise G Hub]
       * wav/v07a01.opus [Background noise G Hub]
       * bgm_v07.stqr
