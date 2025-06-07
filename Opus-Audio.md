@@ -15,4 +15,4 @@ Requirements:
 10. Open up stqr_editor.html and open up the associated .stqr file. Important to note that not all audio files have stqr, but almost all of the .opus files do have one near the source of the .opus files. 
 11. Type in the new data we acquired in the previous steps. Do note that it wants SAMPLES not the hexadecimal for the loops. 
 12. Place your stqr and .opus file in your /romfs/nativeNX/sound/bgm/* where * is what you decided to change. 
-13. You're complete!
+13. You're done!
