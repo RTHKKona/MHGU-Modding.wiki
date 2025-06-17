@@ -155,6 +155,13 @@ Use Ctrl-F to search for what you want.
 04000000 0061BAD0 E1A00000
 ```
 
+## 雷娘 (ThunderGirl)'s Cheats
+
+Remove Talisman Legal Check
+```
+[ThunderGirl - Remove Talisman Legality Check]
+040D0000 0026FBBC EA00000A
+```
 
 ## GBATEMP [Hazerou's Cheats](https://gbatemp.net/threads/cheat-codes-ams-and-sx-os-add-and-request.520293/page-2085#post-9548336)
 
