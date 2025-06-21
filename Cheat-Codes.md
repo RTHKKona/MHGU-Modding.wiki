@@ -251,7 +251,8 @@ Remove Talisman Legal Check
 040D0000 0026FBBC EA00000A
 ```
 
-## Unknown Author's Cheat
+## 花花花花花椰菜's Cheat
+[Found here.](https://tieba.baidu.com/p/9103899275)
 
 Skip Quest Completion Timer (Press L R RightDpad)
 * **Description:** Lets you skip the quest completion timer by pressing L + R + D-Pad Right.
@@ -262,6 +263,17 @@ Skip Quest Completion Timer (Press L R RightDpad)
 780D0000 000000BC
 800040C0
 620D0000 00000000 00000000
+20000000
+```
+
+Instant Quest Completion
+* **Description:** Activation causes instant quest completion once Start+Down is pressed.
+```
+[任务立即完成 START+↓]
+540D0000 0188AD90
+780D0000 000000EC
+80008400
+610D0000 00000000 00000029
 20000000
 ```
 
