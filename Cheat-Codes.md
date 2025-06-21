@@ -188,8 +188,11 @@ Show HP
 04000000 0030112C E1510000 
 04000000 0030118C E320F000 
 04000000 0030073C E3A01000 
-04000000 0060F65C 13A01004 change this 04(yellow) can change the color of HP number
+04000000 0060F65C 13A01004 
 ```
+
+* Change the last row's 04 (yellow) to change the color of HP number.
+
 
 ```
 [show HP]
@@ -211,13 +214,15 @@ Show HP
 04000000 0030112C E3A00004 
 04000000 0030118C E320F000 
 04000000 0030073C E3A01004 
-04000000 0060F65C 13A01004 change this 04(yellow) can change the color of HP number
+04000000 0060F65C 13A01004
 ```
+
+* Change the last row's 04 (yellow) to change the color of HP number.
 
 Transmog
 
 ```
-[MHGU show weapon transmog]
+[MHGU Show Weapon Transmog]
 04000000 002899CC E1D710B4
 04000000 002899D0 E201101F
 04000000 002899D4 E3510015
