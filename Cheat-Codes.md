@@ -140,6 +140,7 @@ Use Ctrl-F to search for what you want.
 ```
 
 ## Mark Boss
+* **Description:** Always keeps the boss marked on the map, as if paintballed.
 * **Author**: Unknown
 
 ```
@@ -148,6 +149,7 @@ Use Ctrl-F to search for what you want.
 ```
 
 ## Auto Display Map
+* **Description:** Automatically reveals the entire map at the start of a quest.
 * **Author**: Unknown
 
 ```
@@ -160,14 +162,14 @@ Use Ctrl-F to search for what you want.
 ## Lawrence's Cheats
 
 All Styles have 3 Hunter Arts
-
+* **Description:** Allows all hunting styles to equip three Hunter Arts.
 ```
 [All Styles 3 Hunter Arts]
 04000000 002778C0 E3A00003
 ```
 
 Show HP
-
+* **Description:** Displays monster HP values when holding the L button.
 ```
 [show HP when hold L]
 04000000 013F1FD8 E59A0000 
@@ -193,7 +195,7 @@ Show HP
 
 * Change the last row's 04 (yellow) to change the color of HP number.
 
-
+* **Description:** Always displays monster HP values.
 ```
 [show HP]
 04000000 013F1FD8 E59A0000 
@@ -220,7 +222,7 @@ Show HP
 * Change the last row's 04 (yellow) to change the color of HP number.
 
 Transmog
-
+* **Description:** Enables the weapon transmogrification feature.
 ```
 [MHGU Show Weapon Transmog]
 04000000 002899CC E1D710B4
@@ -232,6 +234,7 @@ Transmog
 04000000 002874EC EBFADEDB
 ```
 
+* **Description:** Removes restrictions for transmogrification at the Research Lab.
 ```
 [MHGU Research Lab Transmog Unrestricted]
 04000000 0014AFA0 13000001
@@ -242,6 +245,7 @@ Transmog
 ## 雷娘 (ThunderGirl)'s Cheats
 
 Remove Talisman Legal Check
+* **Description:** Disables the game's legality check for talismans.
 ```
 [ThunderGirl - Remove Talisman Legality Check]
 040D0000 0026FBBC EA00000A
@@ -250,7 +254,7 @@ Remove Talisman Legal Check
 ## Unknown Author's Cheat
 
 Skip Quest Completion Timer (Press L R RightDpad)
-
+* **Description:** Lets you skip the quest completion timer by pressing L + R + D-Pad Right.
 ```
 [Skip Quest Results Waiting Time L+R+→]
 540D0000 02126498
@@ -262,7 +266,7 @@ Skip Quest Completion Timer (Press L R RightDpad)
 ```
 
 Always Lucky
-
+* **Description:** Guarantees the Great Luck skill effect, increasing quest rewards.
 ```
 [Great Luck]
 040D0000 003822DC E3A00001
@@ -274,6 +278,7 @@ Always Lucky
 ## Game Speed Modifications
 
 Game Speed x2 (L3 Hold)
+* **Description:** Doubles the game speed while holding down the L3 button.
 ```
 [(Hold L3) Game Speed x2]
 58000000 018A6210
@@ -288,6 +293,7 @@ Game Speed x2 (L3 Hold)
 ```
 
 Speed Controls with L3 and L
+* **Description:** Doubles game speed while holding L3, and activates slow motion while holding L.
 ```
 [(Hold L3) Game Speed x2 (Hold L) SlowMo]
 58000000 018A6210
@@ -309,6 +315,7 @@ Speed Controls with L3 and L
 ## Hunter Speed Modifications
 
 Standard Hunter Speed x2
+* **Description:** Doubles the movement speed of your hunter.
 ```
 [Hunter Speed x2]
 54000000 02126F48
@@ -318,6 +325,7 @@ Standard Hunter Speed x2
 ```
 
 High Hunter Speed x5 
+* **Description:** Multiplies the movement speed of your hunter by five.
 ```
 [Hunter Speed x5]
 54000000 02126F48
@@ -327,6 +335,7 @@ High Hunter Speed x5
 ```
 
 Toggleable Hunter Speed x2
+* **Description:** Doubles your hunter's movement speed while holding the L3 button.
 ```
 [(Hold L3) Hunter Speed x2]
 80000010
@@ -338,6 +347,7 @@ Toggleable Hunter Speed x2
 ```
 
 Toggleable Hunter Speed x5
+* **Description:** Multiplies your hunter's movement speed by five while holding the L3 button.
 ```
 [(Hold L3) Hunter Speed x5]
 80000010
@@ -351,6 +361,7 @@ Toggleable Hunter Speed x5
 ## Weapon Enhancements
 
 Maximum Demon Edge Sharpness
+* **Description:** Your weapon sharpness will never decrease.
 ```
 [Demon Edge Sharpness]
 14060000 0184DDC8 00000000
@@ -362,6 +373,7 @@ Maximum Demon Edge Sharpness
 ```
 
 Great Sword Full Charge
+* **Description:** Instantly charges Great Sword attacks to the maximum level.
 ```
 [Great Sword Charge Max]
 14060000 0184DDC8 00000000
@@ -373,6 +385,7 @@ Great Sword Full Charge
 ```
 
 Long Sword Maximum Spirit Gauge (Red)
+* **Description:** Instantly fills the Long Sword's Spirit Gauge to the maximum red level.
 ```
 [Long Sword Spirit Gauge Max (Red)]
 14060000 0184DDC8 00000000
@@ -390,6 +403,7 @@ Long Sword Maximum Spirit Gauge (Red)
 ```
 
 Dual Blades Maximum Demon Gauge
+* **Description:** Instantly fills the Dual Blades' Demon Gauge.
 ```
 [Dual Blades Demon Gauge Max]
 14060000 0184DDC8 00000000
@@ -401,6 +415,7 @@ Dual Blades Maximum Demon Gauge
 ```
 
 Hammer Charge Level Controls
+* **Description:** Instantly charges the Hammer to level 2 (R+X) or level 3 (R+A).
 ```
 [Hammer Charge (R+X Lvl.2) (R+A Lvl.3)]
 14060000 0184DDC8 00000000
@@ -428,6 +443,7 @@ Hammer Charge Level Controls
 ```
 
 Gun Lance Maximum Shells
+* **Description:** Gives the Gunlance infinite shells.
 ```
 [Gun Lance Shells Max]
 14060000 0184DDC8 00000000
@@ -439,6 +455,7 @@ Gun Lance Maximum Shells
 ```
 
 Gun Lance No Overheating
+* **Description:** Prevents the Gunlance's Wyvern's Fire from overheating.
 ```
 [Gun Lance No Overheat]
 14060000 0184DDC8 00000000
@@ -450,6 +467,7 @@ Gun Lance No Overheating
 ```
 
 Switch Axe Full Gauge
+* **Description:** Instantly fills the Switch Axe's gauge.
 ```
 [Switch Axe Gauge Max]
 14060000 0184DDC8 00000000
@@ -461,6 +479,7 @@ Switch Axe Full Gauge
 ```
 
 Charge Blade Red Shield Charge
+* **Description:** Keeps the Charge Blade's sword in its red charged state.
 ```
 [Charge Blade Red Charged]
 14060000 0184DDC8 00000000
@@ -472,6 +491,7 @@ Charge Blade Red Shield Charge
 ```
 
 Charge Blade Maximum Phials
+* **Description:** Instantly fills and locks the Charge Blade's phials to maximum.
 ```
 [Charge Blade Phials Max]
 14060000 0184DDC8 00000000
@@ -487,6 +507,7 @@ Charge Blade Maximum Phials
 ```
 
 Charge Blade Red Shield Enhancement
+* **Description:** Instantly charges the Charge Blade's shield to red.
 ```
 [Charge Blade Red Shield]
 14060000 0184DDC8 00000000
@@ -500,6 +521,7 @@ Charge Blade Red Shield Enhancement
 ```
 
 Kinsect Maximum Energy Bar
+* **Description:** Gives the Kinsect infinite stamina.
 ```
 [Kinsect Bar Max]
 14060000 0184DDC8 00000000
@@ -511,6 +533,7 @@ Kinsect Maximum Energy Bar
 ```
 
 Kinsect Triple Extract Buff
+* **Description:** Instantly grants and maintains the triple-up buff.
 ```
 [Kinsect Trio Extract]
 14060000 0184DDC8 00000000
@@ -526,6 +549,7 @@ Kinsect Triple Extract Buff
 ```
 
 Bow Maximum Charge Level
+* **Description:** Instantly charges Bow shots to the maximum level.
 ```
 [BOW Max Charge]
 14060000 0184DDC8 00000000
@@ -539,6 +563,7 @@ Bow Maximum Charge Level
 ## Sharpness Modifications
 
 Refill Weapon Sharpness with Plus+Down
+* **Description:** Refills your weapon's sharpness by pressing Plus (+) and D-Pad Down.
 ```
 [PLUS+DOWN Refill Sharpness]
 80008400
@@ -552,6 +577,7 @@ Refill Weapon Sharpness with Plus+Down
 ```
 
 Maximum Weapon Sharpness
+* **Description:** Locks your weapon's sharpness at maximum.
 ```
 [Sharpness Bar Max]
 14060000 0184DDC8 00000000
@@ -563,6 +589,7 @@ Maximum Weapon Sharpness
 ```
 
 Half Weapon Sharpness
+* **Description:** Locks your weapon's sharpness to half of its maximum.
 ```
 [Sharpness Bar Halved]
 14060000 0184DDC8 00000000
@@ -574,6 +601,7 @@ Half Weapon Sharpness
 ```
 
 Minimum Weapon Sharpness
+* **Description:** Locks your weapon's sharpness to its minimum level.
 ```
 [Sharpness Bar Min]
 14060000 0184DDC8 00000000
@@ -587,6 +615,7 @@ Minimum Weapon Sharpness
 ## Hunter Status Modifications
 
 Continuous Health Regeneration
+* **Description:** Your health will continuously regenerate.
 ```
 [HP Always Regen]
 14060000 0184DDC8 00000000
@@ -598,6 +627,7 @@ Continuous Health Regeneration
 ```
 
 Health Cap Maximum 150
+* **Description:** Sets your maximum possible health to 150.
 ```
 [HP Cap Max 150]
 14060000 0184DDC8 00000000
@@ -609,6 +639,7 @@ Health Cap Maximum 150
 ```
 
 Health Maximum 150
+* **Description:** Sets and keeps your current health at 150.
 ```
 [HP Max 150]
 14060000 0184DDC8 00000000
@@ -620,6 +651,7 @@ Health Maximum 150
 ```
 
 Stamina Cap Maximum 150
+* **Description:** Sets your maximum possible stamina to 150.
 ```
 [Max Stamina Cap 150]
 14060000 0184DDC8 00000000
@@ -631,6 +663,7 @@ Stamina Cap Maximum 150
 ```
 
 Stamina Maximum 150
+* **Description:** Sets and keeps your current stamina at 150.
 ```
 [Max Stamina 150]
 14060000 0184DDC8 00000000
@@ -644,6 +677,7 @@ Stamina Maximum 150
 ## Quest Modifications
 
 Infinite Quest Time
+* **Description:** The quest timer never decreases.
 ```
 [Inf. Quest Time]
 54000000 0188AD90
@@ -652,6 +686,7 @@ Infinite Quest Time
 ```
 
 Instant Quest Completion with Minus+Plus
+* **Description:** Instantly completes the quest by pressing Minus (-) and Plus (+).
 ```
 [MINUS+PLUS Instant Quest Clear]
 80000C00
@@ -662,6 +697,7 @@ Instant Quest Completion with Minus+Plus
 ```
 
 Zero Deaths in Quest Counter
+* **Description:** Prevents the faint counter from increasing.
 ```
 [0 Deaths In Quest]
 54000000 0188AD90
