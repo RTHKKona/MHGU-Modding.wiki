@@ -718,3 +718,16 @@ Zero Deaths in Quest Counter
 78000000 000015A6
 62000000 00000000 00000000
 ```
+
+## Unknown Author
+[Found here.](https://www.tekqart.com/thread-396598-1-1.html)
+全生产制造列表无需素材 aka Remove Item/Token Crafting Requirement
+
+```
+[Remove Item Crafting Requirement]
+04000000 0054FEC0 E3000309
+04000000 0054FF70 E3000001
+04000000 00194458 E3000001
+04000000 00524978 E3000001
+04000000 00524A30 E3000001
+```
