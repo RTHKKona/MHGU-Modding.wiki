@@ -2,7 +2,7 @@ Ported from GReinoso96, Aradi147's XXModding. Much Appreciated! [Link](https://g
 
 # Weapon Base Data file structure
 
-Like most files in MHXX, weapon base data files have an 8 byte header, the first four bytes of which are 9A 99 99 3F and the remaining bytes are an entry count, so adjust the entry count if you add or remove entries (not recommended).
+Like most files in MHXX, weapon base data files have an 8 byte header, the first four bytes of which are 66 66 06 40 and the remaining bytes are an entry count, so adjust the entry count if you add or remove entries (not recommended).
 
 Each weapon type has its own slightly different structure after that, and they are:
 
