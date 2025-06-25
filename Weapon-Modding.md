@@ -4,6 +4,8 @@ Ported from GReinoso96, Aradi147's XXModding. Much Appreciated! [Link](https://g
 
 Like most files in MHXX, weapon base data files have an 8 byte header, the first four bytes of which are 66 66 06 40 and the remaining bytes are an entry count, so adjust the entry count if you add or remove entries (not recommended).
 
+Weapon IDs can be found [here](https://docs.google.com/spreadsheets/d/1eUtCh2sIRGe9cOsY2qWf9R4eyEgM13fs2qdqq6BzIp8/edit?gid=1421521050#gid=1421521050)
+
 Each weapon type has its own slightly different structure after that, and they are:
 
 ## GreatSword (00), Sword and Shield (01), Hammer (02), Lance (03), Long Sword (07), Hunting Horn (12) , Bow (10)
