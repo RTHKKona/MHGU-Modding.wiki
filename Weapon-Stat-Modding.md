@@ -220,4 +220,5 @@ Hex | Deviation | Reload | Recoil
 9 |   | Fastest | V. High
 0A |   |   | Maximum
 0B |   |   | Maximum
+
 Credit to aJiJi123 for Bowgun structure.
