@@ -2,7 +2,10 @@ _Written by WeeScottishMan and Poto with help from Handburger, DBouken, Apai's a
 
 # File Structure
 8 byte header, with the first 4 bytes being 9A 99 99 3F and the rest the amount of entries on the file (can be changed to add/remove entries but you aren't going to need to that). After the header there are 5 unused bytes and then the entires start.  <br>
+
 if you want to know which weapon[ID]LevelData file corresponds to the weapon you want to edit their ID will be shown in parenthesis next to their name
+
+Weapon Base IDs can be found [here](https://docs.google.com/spreadsheets/d/1eUtCh2sIRGe9cOsY2qWf9R4eyEgM13fs2qdqq6BzIp8/edit?gid=1421521050#gid=1421521050)    <br>
 
 ## Great Sword (00), Sword and Shield (01), Hammer (02), Lance (03), Long Sword (07), Insect Glaive (13)
 
