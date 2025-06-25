@@ -12,15 +12,15 @@ All weapons of the same tree have the same "Weapon Base ID", so to find them jus
 Offset | Length | Description
 -- | -- | -- 
 +0 | int32 | Weapon Level ID
-+4 | int8 | Weapon Base ID
-+5 | int8 | Level
-+6 | int8 | Sharpness Type
-+7 | int8 | Sharpness Amount
++4 | byte | Weapon Base ID
++5 | byte | Level
++6 | byte | Sharpness Type
++7 | byte | Sharpness Amount
 +8 | int16 | Raw Damage
-+10 | int8 | Defence
-+11 | int8 | Affinity
++10 | byte | Defence
++11 | byte | Affinity
 +12 | int16 | Element/Status Damage
-+14 | int8 | Slots
++14 | byte | Slots
 
 Sharpness type is a pointer to "kireajiData" and it can have values of 00-A3 (0-163)   <br>
 Sharpness Amount is how much sharpness you have, being 150+25*[Amount], with Amount=00-0C (0-12, always in multiples of 2)   <br>
@@ -31,16 +31,16 @@ Sharpness Amount is how much sharpness you have, being 150+25*[Amount], with Amo
 Offset | Length | Description
 -- | -- | -- 
 +0 | int32 | Weapon Level ID
-+4 | int8 | Weapon Base ID
-+5 | int8 | Level
-+6 | int8 | Sharpness Type
-+7 | int8 | Sharpness Amount
++4 | byte | Weapon Base ID
++5 | byte | Level
++6 | byte | Sharpness Type
++7 | byte | Sharpness Amount
 +8 | int16 | Raw Damage
-+10 | int8 | Defence
-+11 | int8 | Affinity
++10 | byte | Defence
++11 | byte | Affinity
 +12 | int16 | Element/Status Damage
-+14 | int8 | Shelling Level/Note Combo ID
-+15 | int8 | Slots
++14 | byte | Shelling Level/Note Combo ID
++15 | byte | Slots
 
 Sharpness type is a pointer to "kireajiData" and it can have values of 00-A3 (0-163)   <br>
 Sharpness Amount is how much sharpness you have, being 150+25*[Amount], with Amount=00-0C (0-12, always in multiples of 2)   <br>
@@ -52,16 +52,16 @@ Note Combo ID is a pointer to fueMusicData, taking values of 00-31 (0-49)    <br
 Offset | Length | Description
 -- | -- | -- 
 +0 | int32 | Weapon Level ID
-+4 | int8 | Weapon Base ID
-+5 | int8 | Level
-+6 | int8 | Sharpness Type
-+7 | int8 | Sharpness Amount
++4 | byte | Weapon Base ID
++5 | byte | Level
++6 | byte | Sharpness Type
++7 | byte | Sharpness Amount
 +8 | int16 | Raw Damage
-+10 | int8 | Defence
-+11 | int8 | Affinity
++10 | byte | Defence
++11 | byte | Affinity
 +12 | int16 | Element/Status Damage
 +15 | int16 | Special Element/Status Damage
-+16 | int8 | Slots
++16 | byte | Slots
 
 Sharpness type is a pointer to "kireajiData" and it can have values of 00-A3 (0-163)   <br>
 Sharpness Amount is how much sharpness you have, being 150+25*[Amount], with Amount=00-0C (0-12, always in multiples of 2)   <br>
@@ -72,32 +72,32 @@ Special Element/Status Damage is used for Dual Element DBs and Status Phial Swax
 Offset | Length | Description
 -- | -- | -- 
 +0 | int32 | Weapon Level ID 
-+4 | int8 | Weapon Base ID 
-+5 | int8  | Level 
++4 | byte | Weapon Base ID 
++5 | byte | Level 
 +6 | int16 | Raw Damage
-+8 | int8  | Unused?
-+9 | int8  | Affinity 
-+10 | int8  |  Element Damage
-+11 | int8  |  Defence
-+12 | int8  |  Slots 
-+13 | int8 |  Arc Shot 
-+14 | int8 |  Max Shot Level
-+15 | int8 |  Charge Lv1 Arrow
-+16 | int8 |  Charge Lv2 Arrow 
-+17 | int8 |  Charge Lv3 Arrow 
-+18 | int8 |  Charge Lv4 Arrow 
-+19 | int8 |  Power Lvl. 1 
-+20 | int8 |  Power Lvl. 2 
-+21 | int8 |  Element Lvl. 1 
-+22 | int8 |  Element Lvl. 2 
-+23 | int8 |  C. Range 
-+24 | int8 |  Poison 
-+25 | int8 |  Para 
-+26 | int8 |  Sleep 
-+27 | int8 |  Exhaust 
-+28 | int8 |  Blast 
-+29 | int8 |  Paint 
-+30 | int8 |  Unkown 
++8 | byte | Unused?
++9 | byte | Affinity 
++10 | byte |  Element Damage
++11 | byte |  Defence
++12 | byte |  Slots 
++13 | byte |  Arc Shot 
++14 | byte |  Max Shot Level
++15 | byte |  Charge Lv1 Arrow
++16 | byte |  Charge Lv2 Arrow 
++17 | byte |  Charge Lv3 Arrow 
++18 | byte |  Charge Lv4 Arrow 
++19 | byte |  Power Lvl. 1 
++20 | byte |  Power Lvl. 2 
++21 | byte |  Element Lvl. 1 
++22 | byte |  Element Lvl. 2 
++23 | byte |  C. Range 
++24 | byte |  Poison 
++25 | byte |  Para 
++26 | byte |  Sleep 
++27 | byte |  Exhaust 
++28 | byte |  Blast 
++29 | byte |  Paint 
++30 | byte |  Unkown 
 
 Max Shot Level goes from 01-04  <br>
 For Arch Shot 00=Focus, 01=Wide, 02=Blast   <br>
@@ -109,101 +109,101 @@ For Coatings 00=Locked, 01=Unlocked, 02=Unlocked with Coating Boost   <br>
 Offset | Length | Description
 -- | -- | -- 
 +0 | int32 | Weapon Level ID
-+4 | int8 | Weapon Base ID
-+5 | int8 | Upgrade
++4 | byte | Weapon Base ID
++5 | byte | Upgrade
 +6 | int16 | Raw Damage
-+8 | int8 | Defence
-+9 | int8 | Affinity
-+10 | int8 | Slots
-+11 | int8 | Deviation
-+12 | int8 | Reload
-+13 | int8 | Recoil
-+14 | int8 | RF/Siege Shot 1 ID
-+15 | int8 | RF/Siege Shot 2 ID
-+16 | int8 | RF/Siege Shot 3 ID
-+17 | int8 | RF/Siege Shot 4 ID
-+18 | int8 | RF/Siege Shot 5 ID
-+19 | int8 | Internal Shot 1 ID
-+20 | int8 | Pouch Ammo
-+21 | int8 | Clip Size
-+22 | int8 | Internal Shot 2 ID
-+23 | int8 | Pouch Ammo
-+24 | int8 | Clip Size
-+25 | int8 | Internal Shot 3 ID
-+26 | int8 | Pouch Ammo
-+27 | int8 | Clip Size
-+28 | int8 | Internal Shot 4 ID
-+29 | int8 | Pouch Ammo
-+30 | int8 | Clip Size
-+31 | int8 | Internal Shot 5 ID
-+32 | int8 | Pouch Ammo
-+33 | int8 | Clip Size
-+34 | int8 | Normal S Lv1 Capacity
-+35 | int8 | S+ Needed
-+36 | int8 | Normal S Lv2 Capacity
-+37 | int8 | S+ Needed
-+38 | int8 | Normal S Lv3 Capacity
-+39 | int8 | S+ Needed
-+40 | int8 | Pierce S Lv1 Capacity
-+41 | int8 | S+ Needed
-+42 | int8 | Pierce S Lv2 Capacity
-+43 | int8 | S+ Needed
-+44 | int8 | Pierce S Lv3 Capacity
-+45 | int8 | S+ Needed
-+46 | int8 | Pellet S Lv1 Capacity
-+47 | int8 | S+ Needed
-+48 | int8 | Pellet S Lv2 Capacity
-+49 | int8 | S+ Needed
-+50 | int8 | Pellet S Lv3 Capacity
-+51 | int8 | S+ Needed
-+52 | int8 | Crag S Lv1 Capacity
-+53 | int8 | S+ Needed
-+54 | int8 | Crag S Lv2 Capacity
-+55 | int8 | S+ Needed
-+56 | int8 | Crag S Lv3 Capacity
-+57 | int8 | S+ Needed
-+58 | int8 | Cluster S Lv1 Capacity
-+59 | int8 | S+ Needed
-+60 | int8 | Cluster S Lv2 Capacity
-+61 | int8 | S+ Needed
-+62 | int8 | Cluster S Lv3 Capacity
-+63 | int8 | S+ Needed
-+64 | int8 | Fire S Lv1 Capacity
-+65 | int8 | S+ Needed
-+66 | int8 | Water S Lv1 Capacity
-+67 | int8 | S+ Needed
-+68 | int8 | Thunder S Lv1 Capacity
-+69 | int8 | S+ Needed
-+70 | int8 | Ice S Lv1 Capacity
-+71 | int8 | S+ Needed
-+72 | int8 | Dragon S Lv1 Capacity
-+73 | int8 | S+ Needed
-+74 | int8 | Poison S Lv1 Capacity
-+75 | int8 | S+ Needed
-+76 | int8 | Poison S Lv2 Capacity
-+77 | int8 | S+ Needed
-+78 | int8 | Para S Lv1 Capacity
-+79 | int8 | S+ Needed
-+80 | int8 | Para S Lv2 Capacity
-+81 | int8 | S+ Needed
-+82 | int8 | Sleep S Lv1 Capacity
-+83 | int8 | S+ Needed
-+84 | int8 | Sleep S Lv2 Capacity
-+85 | int8 | S+ Needed
-+86 | int8 | Exhaust S Lv1 Capacity
-+87 | int8 | S+ Needed
-+88 | int8 | Exhaust S Lv2 Capacity
-+89 | int8 | S+ Needed
-+90 | int8 | Recovery S Lv1 Capacity
-+91 | int8 | S+ Needed
-+92 | int8 | Recovery S Lv2 Capacity
-+93 | int8 | S+ Needed
-+94 | int8 | Paint S Capacity
-+95 | int8 | S+ Needed
-+96 | int8 | Tranq S Capacity
-+97 | int8 | S+ Needed
-+98 | int8 | Alchemy S Capacity?
-+99 | int8 | S+ Needed
++8 | byte | Defence
++9 | byte | Affinity
++10 | byte | Slots
++11 | byte | Deviation
++12 | byte | Reload
++13 | byte | Recoil
++14 | byte | RF/Siege Shot 1 ID
++15 | byte | RF/Siege Shot 2 ID
++16 | byte | RF/Siege Shot 3 ID
++17 | byte | RF/Siege Shot 4 ID
++18 | byte | RF/Siege Shot 5 ID
++19 | byte | Internal Shot 1 ID
++20 | byte | Pouch Ammo
++21 | byte | Clip Size
++22 | byte | Internal Shot 2 ID
++23 | byte | Pouch Ammo
++24 | byte | Clip Size
++25 | byte | Internal Shot 3 ID
++26 | byte | Pouch Ammo
++27 | byte | Clip Size
++28 | byte | Internal Shot 4 ID
++29 | byte | Pouch Ammo
++30 | byte | Clip Size
++31 | byte | Internal Shot 5 ID
++32 | byte | Pouch Ammo
++33 | byte | Clip Size
++34 | byte | Normal S Lv1 Capacity
++35 | byte | S+ Needed
++36 | byte | Normal S Lv2 Capacity
++37 | byte | S+ Needed
++38 | byte | Normal S Lv3 Capacity
++39 | byte | S+ Needed
++40 | byte | Pierce S Lv1 Capacity
++41 | byte | S+ Needed
++42 | byte | Pierce S Lv2 Capacity
++43 | byte | S+ Needed
++44 | byte | Pierce S Lv3 Capacity
++45 | byte | S+ Needed
++46 | byte | Pellet S Lv1 Capacity
++47 | byte | S+ Needed
++48 | byte | Pellet S Lv2 Capacity
++49 | byte | S+ Needed
++50 | byte | Pellet S Lv3 Capacity
++51 | byte | S+ Needed
++52 | byte | Crag S Lv1 Capacity
++53 | byte | S+ Needed
++54 | byte | Crag S Lv2 Capacity
++55 | byte | S+ Needed
++56 | byte | Crag S Lv3 Capacity
++57 | byte | S+ Needed
++58 | byte | Cluster S Lv1 Capacity
++59 | byte | S+ Needed
++60 | byte | Cluster S Lv2 Capacity
++61 | byte | S+ Needed
++62 | byte | Cluster S Lv3 Capacity
++63 | byte | S+ Needed
++64 | byte | Fire S Lv1 Capacity
++65 | byte | S+ Needed
++66 | byte | Water S Lv1 Capacity
++67 | byte | S+ Needed
++68 | byte | Thunder S Lv1 Capacity
++69 | byte | S+ Needed
++70 | byte | Ice S Lv1 Capacity
++71 | byte | S+ Needed
++72 | byte | Dragon S Lv1 Capacity
++73 | byte | S+ Needed
++74 | byte | Poison S Lv1 Capacity
++75 | byte | S+ Needed
++76 | byte | Poison S Lv2 Capacity
++77 | byte | S+ Needed
++78 | byte | Para S Lv1 Capacity
++79 | byte | S+ Needed
++80 | byte | Para S Lv2 Capacity
++81 | byte | S+ Needed
++82 | byte | Sleep S Lv1 Capacity
++83 | byte | S+ Needed
++84 | byte | Sleep S Lv2 Capacity
++85 | byte | S+ Needed
++86 | byte | Exhaust S Lv1 Capacity
++87 | byte | S+ Needed
++88 | byte | Exhaust S Lv2 Capacity
++89 | byte | S+ Needed
++90 | byte | Recovery S Lv1 Capacity
++91 | byte | S+ Needed
++92 | byte | Recovery S Lv2 Capacity
++93 | byte | S+ Needed
++94 | byte | Paint S Capacity
++95 | byte | S+ Needed
++96 | byte | Tranq S Capacity
++97 | byte | S+ Needed
++98 | byte | Alchemy S Capacity?
++99 | byte | S+ Needed
 
 Rapid Fire amount and damage modifier are saved in "rapidshotData"  <br>
 Siege capacity is saved in "SquatshotData"  <br>
