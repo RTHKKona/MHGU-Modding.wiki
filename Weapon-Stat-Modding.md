@@ -5,7 +5,7 @@ _Written by WeeScottishMan and Poto with help from Handburger, DBouken, Apai's a
 
 if you want to know which weapon[ID]LevelData file corresponds to the weapon you want to edit their ID will be shown in parenthesis next to their name
 
-Weapon Base IDs can be found [here](https://docs.google.com/spreadsheets/d/1eUtCh2sIRGe9cOsY2qWf9R4eyEgM13fs2qdqq6BzIp8/edit?gid=1421521050#gid=1421521050)    <br>
+All weapons of the same tree have the same "Weapon Base ID", so to find them just look for their Base ID which can be found [here](https://docs.google.com/spreadsheets/d/1eUtCh2sIRGe9cOsY2qWf9R4eyEgM13fs2qdqq6BzIp8/edit?gid=1421521050#gid=1421521050)    <br>
 
 ## Great Sword (00), Sword and Shield (01), Hammer (02), Lance (03), Long Sword (07), Insect Glaive (13)
 
