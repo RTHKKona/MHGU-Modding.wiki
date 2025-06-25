@@ -1,4 +1,4 @@
-_Written by WeeScottishMan and Poto with help from HandBurger, DBouken, Poto, Apai's amazing Google docs page found [here](https://docs.google.com/document/d/1aGp3sEFkZtsGbRmVzi74aAgVUaS8VWPrai0m4ZGWWnU/edit?tab=t.0)_
+_Written by WeeScottishMan and Poto with help from Handburger, DBouken, Apai's amazing Google docs page found [here](https://docs.google.com/document/d/1aGp3sEFkZtsGbRmVzi74aAgVUaS8VWPrai0m4ZGWWnU/edit?tab=t.0)_
 
 # File Structure
 8 byte header, with the first 4 bytes being 9A 99 99 3F and the rest the amount of entries on the file (can be changed to add/remove entries but you aren't going to need to that). After the header there are 5 unused bytes and then the entires start.  <br>
