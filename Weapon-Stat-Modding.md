@@ -202,6 +202,10 @@ Offset | Length | Description
 +98 | int8 | Alchemy S Capacity?
 +99 | int8 | S+ Needed
 
+Rapid Fire amount and damage modifier are saved in "rapidshotData"  <br>
+Siege capacity is saved in "SquatshotData"  <br>
+For S+ 00=yes, 01=no. Only Normal, Pierce, Pellet, Crag, and Cluster have an S+ skill so for the other ammos this should always be set to 01 if you want them to be able to fire that type of ammo.  <br>
+
 Hex | Deviation | Reload | Recoil
 -- | -- | -- | --
 0 | None | Slowest |  
@@ -216,7 +220,4 @@ Hex | Deviation | Reload | Recoil
 9 |   | Fastest | V. High
 0A |   |   | Maximum
 0B |   |   | Maximum
-
-Rapid Fire amount and damage modifier are saved in "rapidshotData"  <br>
-Siege capacity is saved in "SquatshotData"  <br>
-For S+ 00=yes, 01=no. Only Normal, Pierce, Pellet, Crag, and Cluster have an S+ skill so for the other ammos this should always be set to 01 if you want them to be able to fire that type of ammo.  <br>
+Credit to aJiJi123 for Bowgun structure.
