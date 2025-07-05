@@ -733,6 +733,7 @@ Zero Deaths in Quest Counter
 ```
 Defense Cheats (unknown author) 
 * Edited by Handburger
+> I changed the first and third row's arithmetic to do division instead of multiplication as specified in the original cheat's 5x.
 
 ```
 [x0.9 Hunter Defense]
