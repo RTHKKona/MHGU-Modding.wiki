@@ -248,11 +248,11 @@ QQ Group 207565704
 Remove Talisman Legal Check
 * **Description:** Disables the game's legality check for talismans.
 ```
-[ThunderGirl - Remove Talisman Legality Check]
+[Remove Talisman Legality Check]
 040D0000 0026FBBC EA00000A
 ```
 
-## Equipment Box Everywhere
+Equipment Box Everywhere
 ```
 [All boxes in the village and Multiplayer Hub become equipment boxes // Press and hold R to open and become Prowler equipment boxes]
 040D0000 00298274 E3A01000
