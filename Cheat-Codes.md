@@ -243,12 +243,28 @@ Transmog
 ```
 
 ## 雷娘 (ThunderGirl)'s Cheats
+QQ Group 207565704
 
 Remove Talisman Legal Check
 * **Description:** Disables the game's legality check for talismans.
 ```
 [ThunderGirl - Remove Talisman Legality Check]
 040D0000 0026FBBC EA00000A
+```
+
+## Equipment Box Everywhere
+```
+[All boxes in the village and Multiplayer Hub become equipment boxes // Press and hold R to open and become Prowler equipment boxes]
+040D0000 00298274 E3A01000
+040D0000 00298278 E59F0018
+040D0000 0029827C E79F0000
+040D0000 00298280 E590001C
+040D0000 00298284 E30113FC
+040D0000 00298288 E7900001
+040D0000 0029828C E3100040
+040D0000 00298290 0AFFFFEA
+040D0000 00298294 1A000030
+040D0000 00298298 015ED8D4
 ```
 
 ## 花花花花花椰菜's Cheat
