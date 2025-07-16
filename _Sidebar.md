@@ -62,6 +62,7 @@
 
   * [General Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/General-Modding)
   * [GUI Editing](https://github.com/RTHKKona/MHGU-Modding/wiki/GUI-Editing)
+  * [Font Editing](https://github.com/RTHKKona/MHGU-Modding/wiki/Font-Editing)
 </general>
 
 ## Custom Quest Modding
