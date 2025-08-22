@@ -52,6 +52,10 @@ nativeNX/Sound/Bgm
   * bgm_em087_Lastboss4_1 [Ahtal-Ka OST]
   * bgm_em087_Lastboss4_2 [Ahtal-Ka OST]
   * bgm_map**_bt [See below for naming scheme. Most map**_bt.opus are here. Of note is that 10, 15, 16, 18, 19, 20, 21 don't have one.]
+  * bgm_map01_bt
+  * bgm_map01_bt
+  * bgm_map01_bt
+  * bgm_map01_bt
 
 
 * /Title
