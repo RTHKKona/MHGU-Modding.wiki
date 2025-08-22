@@ -51,11 +51,24 @@ nativeNX/Sound/Bgm
   * bgm_em087_Lastboss3 [Ahtal-Ka OST]
   * bgm_em087_Lastboss4_1 [Ahtal-Ka OST]
   * bgm_em087_Lastboss4_2 [Ahtal-Ka OST]
-  * bgm_map**_bt [See below for naming scheme. Most map**_bt.opus are here. Of note is that 10, 15, 16, 18, 19, 20, 21 don't have one.]
-  * bgm_map01_bt
-  * bgm_map01_bt
-  * bgm_map01_bt
-  * bgm_map01_bt
+  * bgm_map01_bt [Jurassic Frontier]
+  * bgm_map02_bt [Verdant Hills]
+  * bgm_map03_bt [Arctic Ridge]
+  * bgm_map04_bt [Mountain Peaks]
+  * bgm_map05_bt [Dunes]
+  * bgm_map06_bt [Deserted Island]
+  * bgm_map07_bt [Marshlands]
+  * bgm_map08_bt [Volcano] 
+  * bgm_map09_bt [Arena] 
+  * bgm_map11_bt [Ancestral Steppe]
+  * bgm_map12_bt [Volcanic Hollow]
+  * bgm_map13_bt [Primal Forest]
+  * bgm_map14_bt [Frozen Seaway]
+  * bgm_map17_bt [Forlorn Arena]
+  * bgm_map22_bt [Desert]
+  * bgm_map23_bt [Jungle]
+  * bgm_map24_bt [Ruined Pinnacle]
+
 
 
 * /Title
@@ -106,6 +119,7 @@ nativeNX/Sound/Bgm
       * wav/v07a00.opus [Background noise G Hub]
       * wav/v07a01.opus [Background noise G Hub]
       * bgm_v07.stqr
+These are background noises like foliage and birds etc. For the actual battle music for the location, scroll back up.
     * Map 1d/n [ Jurassic Frontier ]
     * Map 2d/n [ Verdant Hills ]
     * Map 3d/n [ Arctic Ridge ]
