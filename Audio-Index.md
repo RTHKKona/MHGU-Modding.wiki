@@ -119,7 +119,9 @@ nativeNX/Sound/Bgm
       * wav/v07a00.opus [Background noise G Hub]
       * wav/v07a01.opus [Background noise G Hub]
       * bgm_v07.stqr
-These are background noises like foliage and birds etc. For the actual battle music for the location, scroll back up.
+
+> These are background noises like foliage and birds etc. For the actual battle music for the location, scroll back up.
+
     * Map 1d/n [ Jurassic Frontier ]
     * Map 2d/n [ Verdant Hills ]
     * Map 3d/n [ Arctic Ridge ]
