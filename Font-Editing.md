@@ -1,7 +1,7 @@
 Credits to zelmon64 on the MHGU Mod Server for writing this tutorial. Handburger - Editor
 
 1. Extract the Game Font Data file by dumping the romfs. The file is at `nativeNX/[LANGUAGE]/GUI/02_common/font/font_festa.gfd` where [LANGUAGE] is the three character language code.
-2. Extract the font texture file `GUI/02_common/font/font_festa_09_HQ.tex` from `nativeNX/loc/arc/resident.arc` (09 has some blank space) using Kuriimu2 or similar. Export the texture image from the tex file using something such as Kukkii from Kuriimu.
+2. Extract the font texture file `GUI/02_common/font/font_festa_00_HQ.tex` from `nativeNX/loc/arc/resident.arc` (09 has some blank space) using Kuriimu2 or similar. Export the texture image from the tex file using something such as Kukkii from Kuriimu.
 3. Check available characters in the font.
 `fc-query --format='%{charset}\n' ADYS-Regular-V5-4.ttf`
 4. Make images of the desired characters.
