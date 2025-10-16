@@ -303,6 +303,19 @@ Always Lucky
 
 ## GBATEMP [Hazerou's Cheats](https://gbatemp.net/threads/cheat-codes-ams-and-sx-os-add-and-request.520293/page-2085#post-9548336)
 
+## Camera Lock-on V1 - found [here](https://www.youtube.com/live/cJER9XHHHoU)
+* **Description:** Locks onto the monster repeatedly.
+
+```
+[Lock-on Target V1]
+14060000 0184DDC8 00000000 
+540F0000 02126F48 
+540F1000 00000058 
+780F0000 0000145C 
+640F0000 00000000 40A00000 
+20000000
+```
+
 ## Game Speed Modifications
 
 Game Speed x2 (L3 Hold)
