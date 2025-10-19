@@ -48,7 +48,7 @@ nativeNX/Sound/Bgm
   * bgm_em086_Shinmain [Valstrax OST]
   * bgm_em087_Lastboss1 [Ahtal-Ka OST - Phase 1]
   * bgm_em087_Lastboss2 [Ahtal-Ka OST - Phase 2]
-  * bgm_em087_Lastboss3 [Ahtal-Ka OST - Proof of a Hero]
+  * bgm_em087_Lastboss3 [Ahtal-Ka OST - Phase 3?]
   * bgm_em087_Lastboss4_1 [Ahtal-Ka OST - Proof of a Hero Intro (no loop)]
   * bgm_em087_Lastboss4_2 [Ahtal-Ka OST - Proof of a Hero pre-Intro ramp up (no loop)]
   * bgm_map01_bt [Jurassic Frontier]
