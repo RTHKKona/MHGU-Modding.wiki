@@ -79,12 +79,14 @@
 </item>
 
 ## IDs
-  * [Item IDs](https://github.com/RTHKKona/MHGUModding/wiki/Item-IDs)
-  * [Monster IDs](https://github.com/RTHKKona/MHGUModding/wiki/Monster-IDs)
-  * [Quest IDs](https://github.com/RTHKKona/MHGUModding/wiki/Quest-IDs)
-  * [Skill IDs](https://github.com/RTHKKona/MHGUModding/wiki/Skill-IDs)
-  * [Weapon IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-IDs)
+  * [Armor IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Armor-IDs)
+  * [Item IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Item-IDs)
+  * [Monster IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Monster-IDs)
   * [Palico IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Palico-IDs)
+  * [Quest IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Quest-IDs)
+  * [Skill IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Skill-IDs)
+  * [Weapon IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-IDs)
+
 
 ## Future Plans and Research
 <Research>
