@@ -267,6 +267,24 @@ Equipment Box Everywhere
 040D0000 00298298 015ED8D4
 ```
 
+```
+[雷娘 Customize the first slot of the equipment box // ZL+ZR+A to open]
+540D0000 01856FE8
+80000301
+780D0000 00000020
+640D0000 00000000 000A0006
+780D0000 0000000C
+680D0000 01640002 11210405
+20000000
+```
+Adjust via editing "2 11210405" in this format"K TTSSYYXX"
+
+XX = Skill 1 ID
+YY = Skill 2 ID
+SS = Skill 1 Points
+TT = Skill 2 Points
+K = Slot Count (0,1,2,3)
+
 ## 花花花花花椰菜's Cheat
 [Found here.](https://tieba.baidu.com/p/9103899275)
 
