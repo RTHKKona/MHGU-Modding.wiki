@@ -48,6 +48,14 @@ Use Ctrl-F to search for what you want.
 * **Notes**: This one appears to be smoother and allows for VSync with Ryujinx. I believe it's because of the 04100000 line potentially setting the framerate in a more complete fashion than the original masagrator code.
 
 ```
+[60 FPS]
+04100000 040208B4 00000000
+58000000 018A6210 
+78000000 0000243C 
+64000000 00000000 42700000 
+```
+
+```
 [75 FPS]
 04100000 040208B4 00000000
 58000000 018A6210 
