@@ -7,17 +7,17 @@ By Handburger
 
 nativeNX/Sound/Bgm
 * /Battle
-  * Bgm_em_mid01 [Default Combat]
-  * Bgm_em_mid02 [Default Combat 2]
-  * Bgm_em_Named [Deviant]
-  * Bgm_em_named_dia1 [Bloodbath Diablos 1]
-  * Bgm_em_named_dia2 [Bloodbath Diablos 2]
-  * Bgm_em_neko [Cat tomfoolery-type OST]
-  * Bgm_em012_lao1 [Lao Shan Lung OST 1]
-  * Bgm_em012_lao2 [Lao Shan Lung OST 2]
-  * Bgm_em012_lao3 [Lao Shan Lung OST 3]
+  * bgm_em_mid01 [Default Combat]
+  * bgm_em_mid02 [Default Combat 2]
+  * bgm_em_Named [Deviant]
+  * bgm_em_named_Dia1 [Bloodbath Diablos 1]
+  * bgm_em_named_Dia2 [Bloodbath Diablos 2]
+  * bgm_em_Neko [Cat tomfoolery-type OST]
+  * bgm_em012_Lao1 [Lao Shan Lung OST 1]
+  * bgm_em012_Lao2 [Lao Shan Lung OST 2]
+  * bgm_em012_Lao3 [Lao Shan Lung OST 3]
   * bgm_em013_Mira1 [Fatalis]
-  * Bgm_em013_mira2 [Fatalis]
+  * bgm_em013_Mira2 [Fatalis]
   * bgm_em018_Yiangaruga [Yian Garuga OST]
   * bgm_em023_Rajang [Rajang OST]
   * bgm_em024_Daola [Kushala Daora OST]
@@ -31,7 +31,7 @@ nativeNX/Sound/Bgm
   * bgm_em050_Albatorion [Alatreon OST]
   * bgm_em057_Zinogre [Zinogre OST]
   * bgm_em058_Amatsu01 [Amatsu OST]
-  * Bgm_em058_amatsu02 [Amatsu OST 2]
+  * bgm_em058_Amatsu02 [Amatsu OST 2]
   * bgm_em063_Bracchidios [Bracchy OST]
   * bgm_em071_Gore [Gore Magala OST]
   * bgm_em071_Gore2 [Chaotic Gore Magala OST]
@@ -72,8 +72,8 @@ nativeNX/Sound/Bgm
 
 
 * /Title
-  * Bgm_title [Title Theme]
-  * Bgm_download [DLC Download Theme]
+  * bgm_title [Title Theme]
+  * bgm_download [DLC Download Theme]
 * /Map
     * V00 [ Hunters Hub ]
       * wav/bgm_v00.opus
