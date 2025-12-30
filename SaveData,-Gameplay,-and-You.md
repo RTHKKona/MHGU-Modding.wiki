@@ -13,6 +13,12 @@
   * Dawnshifter's [MHXX Switch Save Editor](https://github.com/Dawnshifter/MHXXSwitchSaveEditor)
 * AlexanderLance's [MHGU-MHXX-Save-Converter-Script](https://github.com/Alexander-Lancellott/MHGU-MHXX-Save-Converter-Script)
 
+## DLC
+* Sonansune's DLC Save with Transfer Bonus - [here](https://gbatemp.net/attachments/0100770008dd8000-7z.173065/)
+* DLC Injecting (if you already have progress) - [here](https://gbatemp.net/attachments/mhgu_dlc_injector-zip.240643/)
+
+
 ## Ultra-wide Screen Mods
 * Fl4sh's [collection of graphics mods](https://github.com/Fl4sh9174/Switch-Ultrawide-Mods/blob/main/MONSTER%20HUNTER%20GENERATIONS%20ULTIMATE%20%5B0100770008DD8000%5D%5BUS%5D%5Bmods%5D.zip)
 > Includes 21:9 ; 3840x2160 ; 3440x1440 ; 2560x1440
+
