@@ -12,6 +12,8 @@
   * Silverjolteon's [MHGU Save Manager](https://silverjolteon.github.io/MHGU/save-manager/index.html)
   * Dawnshifter's [MHXX Switch Save Editor](https://github.com/Dawnshifter/MHXXSwitchSaveEditor)
 * AlexanderLance's [MHGU-MHXX-Save-Converter-Script](https://github.com/Alexander-Lancellott/MHGU-MHXX-Save-Converter-Script)
+* MHGU 100% Save [Here](https://www.mediafire.com/file/ydjle8koh7mhari/MONSTER_HUNTER_GENERATIONS_ULTIMATE_save_data_-_2024-05-18_12_38.zip/file)
+* MHXX 100% Save [Here](https://gbatemp.net/threads/mh3u-mh4u-mhxx-save-files-100-completed-modded.669358/)
 
 ## DLC
 * Sonansune's DLC Save with Transfer Bonus - [here](https://gbatemp.net/attachments/0100770008dd8000-7z.173065/)
