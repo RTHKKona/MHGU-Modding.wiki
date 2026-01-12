@@ -16,6 +16,7 @@ Use Ctrl-F to search for what you want.
 * **Author**: Fexty (Based on a 3DS code by Haruto)
 * **Notes:**
   - Doing weapon transmog doesn't cost any zenny/materials
+  - Requires Transmog to be unlocked.
   - When doing weapon transmog on an insect glaive, swap the kinsect to a dummy one first, as doing the transmog will delete the attached kinsect.
 ```
 [Weapon Transmog]
