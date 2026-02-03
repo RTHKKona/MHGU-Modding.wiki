@@ -30,6 +30,14 @@ Use Ctrl-F to search for what you want.
 04000000 00140C48 E3510002
 ```
 
+## Mark Small Monsters
+* Original MHXX cheat code by [HeadPanda](https://gist.github.com/HeadPanda/77cadf4ad8a57f9b49b15097dfa97aca) adapted to GU by Fexty
+
+```
+[Mark Small Monsters]
+04000000 000C0958 E3A00001
+```
+
 ## FPS Mods
 * **Description**: Changes the FPS cap
 * **Author**: masagrator
