@@ -38,6 +38,15 @@ Use Ctrl-F to search for what you want.
 04000000 000C0958 E3A00001
 ```
 
+## Disable Legal Prowler Validation
+* Original MHXX cheat code by Haruto, adapted to GU by Fexty
+
+```
+[Disable Prowler Validation]
+04000000 0025E180 E3150000
+```
+
+
 ## FPS Mods
 * **Description**: Changes the FPS cap
 * **Author**: masagrator
