@@ -31,7 +31,7 @@ Use Ctrl-F to search for what you want.
 ```
 
 ## Mark Small Monsters
-* Original MHXX cheat code by [HeadPanda](https://gist.github.com/HeadPanda/77cadf4ad8a57f9b49b15097dfa97aca) adapted to GU by Fexty
+* Original MHXX cheat code by [YMYN](http://www.speedfly.cn/18612.html) adapted to GU by Fexty
 
 ```
 [Mark Small Monsters]
