@@ -1,4 +1,4 @@
-Various Cheat Codes for the game. Codes **always** target game version `1.4.0` unless noted otherwise. Also, these are written in Atmosphère cheat code format. Credits go to the creators of the mentioned cheats. This source just aims to provide this information publicly.
+Various Cheat Codes for the game. Codes **always** target MHGU Nintendo Switch game version `1.4.0` unless noted otherwise. Also, these are written in Atmosphère cheat code format. Credits go to the creators of the mentioned cheats. This source just aims to provide this information publicly.
 
 Use Ctrl-F to search for what you want.
 
