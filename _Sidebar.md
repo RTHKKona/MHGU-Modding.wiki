@@ -23,7 +23,7 @@
 
 ***
 ## Forge Plugin Framework
-  * [Forge](https://github.com/RTHKKona/MHGU-Modding/wiki/forge)
+  * [MHGU Forge](https://github.com/RTHKKona/MHGU-Modding/wiki/MHGU-forge)
 
 ## Audio/Video Modding
 
