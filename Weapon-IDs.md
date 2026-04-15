@@ -14,3 +14,4 @@
 * [Hunting Horn-IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Hunting-Horn-IDs)   12
 * [Insect Glaive-IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Insect-Glaive-IDs) 13
 * [Charge Blade-IDs](https://github.com/RTHKKona/MHGU-Modding/wiki/Charge-Blade-IDs)   14
+* [Motion Values](https://docs.google.com/spreadsheets/d/1eUtCh2sIRGe9cOsY2qWf9R4eyEgM13fs2qdqq6BzIp8/edit?gid=0#gid=0)
