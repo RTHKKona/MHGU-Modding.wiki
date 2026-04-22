@@ -9,6 +9,10 @@
   > I made a Python fork specifically with what I wanted from Kuriimu2. 
   > Do note that the actual .arc decompression and all of the actual processing was directly from Kuriimu2 and I do not take credit for that. The only things I added were the dark mode, highly-improved batch injection/extraction functionality, a log to view the backend, and UI.  
   >
+* Pax Arc Explorer
+  > [Pax Arc Explorer Github](https://github.com/Paxlord/pax_arc_explorer)
+  > A new dark-mode .arc file explorer. An alternative to Kuriimu2 and SaladSoftware.
+  >
 * Latest Python 3.*
   > [Python Download](https://www.python.org/downloads/) Needed for some programs.
   > Some programs require 2.7 (dasding mhtools)
