@@ -882,3 +882,10 @@ Defense Cheats (unknown author)
 04000000 013F1E88 00000000
 04000000 000E3680 EB4C39FA
 ```
+
+Unknown Author Cheats
+
+```
+[Inf Use Carry Item]    
+04000000 003015F8 E3A07000
+```
