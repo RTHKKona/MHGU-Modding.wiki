@@ -58,6 +58,7 @@
   * [Weapon Modding](https://github.com/RTHKKona/MHGUModding/wiki/Weapon-Modding)
   * [Weapon Transmog](https://github.com/RTHKKona/MHGUModding/wiki/Weapon-Transmog)
   * [Weapon Stat Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-Stat-Modding)
+  * [Weapon Parameters](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-Parameter-Modding)
 </weapon>
 
 ### General Game Modding
