@@ -59,7 +59,6 @@ Offset | Length | Parameter
 +28/32/36 | byte | Rapid Fire Rain number of shots
 +40/44/48 | byte | Charge Shot number of shots
 +64 | float32 | Adept Power Reload duration in frames
-+164 or +168 | float32 | Valor Power Reload duration in frames
 +172 | float32 | Valor Power Reload valor gauge generation modifier
 +192 | float32 | Aerial Power Reload duration in frames
 
