@@ -363,7 +363,7 @@ Always Lucky
 ```
 
 ## Game Speed Modifications
-
+(Not recommended)
 Game Speed x2 (L3 Hold)
 * **Description:** Doubles the game speed while holding down the L3 button.
 ```
@@ -380,6 +380,7 @@ Game Speed x2 (L3 Hold)
 ```
 
 Speed Controls with L3 and L
+(Not recommended)
 * **Description:** Doubles game speed while holding L3, and activates slow motion while holding L.
 ```
 [(Hold L3) Game Speed x2 (Hold L) SlowMo]
@@ -422,6 +423,7 @@ High Hunter Speed x5
 ```
 
 Toggleable Hunter Speed x2
+(Recommended if you want extra speed)
 * **Description:** Doubles your hunter's movement speed while holding the L3 button.
 ```
 [(Hold L3) Hunter Speed x2]
