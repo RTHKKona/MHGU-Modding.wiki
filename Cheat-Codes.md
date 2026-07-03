@@ -887,6 +887,7 @@ Defense Cheats (unknown author)
 
 Unknown Author Cheats
 
+> Infinite Usable Items
 ```
 [Inf Use Carry Item]    
 04000000 003015F8 E3A07000
