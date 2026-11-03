@@ -1,4 +1,3 @@
-## MHGU Forge
 An environment for linking, runtime hooking and code patching in Monster Hunter Generations Ultimate. Initially developed by Jeffi6375, and completed by Fexty. Forge is a GU modding runtime and plugin ecosystem for MHGU that loads .nro plugins directly into the game. It provides a framework with safe Rust bindings via mhgu-forge, memory hooking utilities, and an integrated ImGui settings overlay accessed via the Insert key.
 
 Links to Resources:
