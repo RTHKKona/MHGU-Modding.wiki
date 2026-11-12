@@ -1,5 +1,7 @@
 Various Cheat Codes for the game. Codes **always** target MHGU Nintendo Switch game version `1.4.0` unless noted otherwise. Also, these are written in Atmosphère cheat code format. Credits go to the creators of the mentioned cheats. This source just aims to provide this information publicly.
 
+Update 2026/11/12 - These codes are explicitly designed for CFW/Emulators, so compatibility with recompilations are untested and are likely to cause problems as addresses targeted by the cheat codes are not the same as standard Atmosphere GU on accurate platforms.
+
 Use Ctrl-F to search for what you want.
 
 ## Blademaster/Gunner Armor Transmog
