@@ -47,6 +47,17 @@
   > [MH-Tools-and-Scripts Github](https://github.com/Silvris/MH-Tools-and-Scripts)
   > Miscellaneous scripts and tools spanning the Monster Hunter series (MH1-GU, Frontier, World, Generations Ultimate).
 
+### Appearance Mod Toolkits (Bilibili, AI-assisted)
+* MT_tools (岛子乐) — *2026-11-28*
+  > [MHGU-人物外观mod制作工具 MT_tools (Bilibili)](https://www.bilibili.com/video/BV1KR1KzfE42/)
+  > AI-assisted Blender toolkit for making MHGU character appearance mods. Design: you hand the MTtools folder plus your model / motion files to an AI and it builds the mod from a bundled skill. Requires Blender (3.0.1 recommended). Download: [lanzout.com/b01i62e1cb](https://wwbhx.lanzout.com/b01i62e1cb) (password `Daze`); older build: [lanzout.com/b01i61ukha](https://wwbhx.lanzout.com/b01i61ukha) (password `Daze`).
+* MHGU 外观工坊 / Appearance Workshop (坏実) — *beta, 2026-11-19*
+  > [MHGU外观工坊测试版 (Bilibili)](https://www.bilibili.com/video/BV13xs86NE8B/)
+  > Beta tool aimed at letting anyone make model mods simply; author states it is unfinished ("希望大佬完善") and no GitHub repo exists. Related demo of free weapon/armor transmog awaiting the workshop's completion: [MHGU 自由幻化武器防具](https://www.bilibili.com/video/BV1UoyVz2EG1/). No public download link found — check the video comments / author (UID 50347064) for releases.
+* MHGU 人物替换防具MOD skill (幼刀CDD) — *2026-10-17*
+  > [防具替换人物mod制作SKILL (Bilibili)](https://www.bilibili.com/video/BV1HeJi6sEnw/)
+  > AI skill package for armor-to-character replacement mods in MHGU (works with small files, e.g. MMD models).
+
 ## Text
 * GMD Library and Parsing
   > Beeequeue's [gmd tool](https://github.com/beeequeue/gmd) is a TypeScript/Node.js library and CLI for parsing and serializing GMD files for the MT Framework engine, specifically for MHGU.
