@@ -30,6 +30,9 @@
   > For working with .wav files and finding sample values, loop start and end points.
 
 ## Models
+* MT Framework CrossPlat (yssazsj) — *last updated 2026-07-17*
+  > [MT_Framework_CrossPlat Github](https://github.com/yssazsj/MT_Framework_CrossPlat)
+  > Blender add-on for importing **and exporting** `.mod` models for MH3G, MH4G and MHXX/GU. Auto-detects format; supports vertex weights, UVs, normals and tangents. AI-assisted project, work in progress.
 * MT Framework Blender Importer (axestyra) — *last updated 2026-06-27*
   > [mt-framework-blender Github](https://github.com/axestyra/mt-framework-blender)
   > Blender 3.0+ add-on. Imports `.mod` geometry, skeleton, skin weights, UVs and normals, `.lmt` skeletal animation, and binds textures from the `.mrl` material file. Supports `.mod` versions 230 and 231. **Import-only** — no write-back to the game format.
