@@ -1,5 +1,5 @@
 # **Primary Tools**
-* Kuriimu2
+* Kuriimu2 (FanTranslatorsInternational)
   > [Kuriimu2 Download](https://github.com/FanTranslatorsInternational/Kuriimu2/releases/)
   >
   > Used for .arc opening, .tex export, .arc recompression. You will need .Net Desktop Runtime 3.1.6 to run this! [Here](https://dotnet.microsoft.com/en-us/download/dotnet/3.1)
@@ -9,7 +9,7 @@
   > I made a Python fork specifically with what I wanted from Kuriimu2.
   > Do note that the actual .arc decompression and all of the actual processing was directly from Kuriimu2 and I do not take credit for that. The only things I added were the dark mode, highly-improved batch injection/extraction functionality, a log to view the backend, and UI.
   >
-* Pax Arc Explorer
+* Pax Arc Explorer (Paxlord)
   > [Pax Arc Explorer Github](https://github.com/Paxlord/pax_arc_explorer)
   > A new dark-mode .arc file explorer. An alternative to Kuriimu2 and SaladSoftware.
   >
@@ -36,10 +36,10 @@
 * MT Framework Blender Importer (axestyra) — *last updated 2026-06-27*
   > [mt-framework-blender Github](https://github.com/axestyra/mt-framework-blender)
   > Blender 3.0+ add-on. Imports `.mod` geometry, skeleton, skin weights, UVs and normals, `.lmt` skeletal animation, and binds textures from the `.mrl` material file. Supports `.mod` versions 230 and 231. **Import-only** — no write-back to the game format.
-* Revilib .mod to .gltf
+* Revilib .mod to .gltf (PredatorCZ)
   > [Revillib Github](https://github.com/PredatorCZ/RevilLib)
   > MT Framework / RE Engine library and CLI. `mod_to_gltf` converts `.mod` -> `.glb`; `lmt_to_gltf` batches `.lmt` animations onto the model via a `batch.json` and outputs an animated `.glb`.
-* RevilMax
+* RevilMax (PredatorCZ)
   > [RevilMax](https://github.com/PredatorCZ/RevilMax) used for lmt files for MT Framework. 3ds Max (2010-2021) importer for MT Framework / RE formats.
 * Autodesk 3DSMAX 2012
   > Current MHGU Plugin for mod import and export. [MT Framework MHGU.zip](https://github.com/user-attachments/files/19524545/MT.Framework.MHGU.zip)
@@ -62,37 +62,37 @@
   > AI skill package for armor-to-character replacement mods in MHGU (works with small files, e.g. MMD models).
 
 ## Text
-* GMD Library and Parsing
+* GMD Library and Parsing (beeequeue)
   > Beeequeue's [gmd tool](https://github.com/beeequeue/gmd) is a TypeScript/Node.js library and CLI for parsing and serializing GMD files for the MT Framework engine, specifically for MHGU.
 
 ## Textures
-* SoupTextures — *last updated 2025-10-25*
+* SoupTextures (Handburger / RTHKKona) — *last updated 2025-10-25*
   > [SoupTextures Github](https://github.com/RTHKKona/SoupTextures)
   > GU-only MT Framework 2.x `.TEX` texture handler. Imports `.TEX` / PNG / DDS and exports to PNG or `.TEX`. Replaces the old Kuriimu / Noesis `.tex` workflow for GU.
-* MHGU-Texture-Tool — *last updated 2022-09-11*
+* MHGU-Texture-Tool (Luckyguess-0) — *last updated 2022-09-11*
   > [MHGU-Texture-Tool Github](https://github.com/Luckyguess-0/MHGU-Texture-Tool)
   > Batch texture replacer that scans a `NativeNX` dump for textures matching the replacement filenames.
 * Adobe Photoshop/Gimp
   > Needed for removing the alpha layer from png, and editing
 
 ## Game Data
-* Titanbreak Suite — *last updated 2026-01-05*
+* Titanbreak Suite (Handburger / RTHKKona) — *last updated 2026-01-05*
   > [Titanbreak-Tools Github](https://github.com/RTHKKona/Titanbreak-Tools)
   > GUI suite of binary editors for monster/data files, reading `NativeNX` archive dumps directly. Includes Enrage, HP, Loot (Hagi), Stagger and Resident (RDB) editors.
-* xfs2json — *last updated 2025-05-09*
+* xfs2json (Fexty) — *last updated 2025-05-09*
   > [xfs2json Github](https://github.com/Fexty12573/xfs2json)
   > MT Framework XFS binary <-> JSON converter (and back) for MHGU and other MT Framework games.
-* MHGU-Save-Tool — *last updated 2021-09-13*
+* MHGU-Save-Tool (Luckyguess-0) — *last updated 2021-09-13*
   > [MHGU-Save-Tool Github](https://github.com/Luckyguess-0/MHGU-Save-Tool)
   > Save management and charm export tool for MHGU.
 
 ## Mod Management / Plugins
-* dreamSort Mod Manager — *v7.4.6, 2026-12-12*
+* dreamSort Mod Manager (Handburger / RTHKKona) — *v7.4.6, 2026-12-12*
   > [dreamSort Github Releases](https://github.com/RTHKKona/dreamSort/releases) ; [dreamSort on GameBanana](https://gamebanana.com/tools/20124)
   > PySide6 mod manager / loader with manifest parsing, load-order control, bulk enable/disable/delete and Recomp integration.
-* mhgu-forge / cargo-mhgu-forge — *2.0.0, 2026-11*
+* mhgu-forge / cargo-mhgu-forge (Fexty) — *2.0.0, 2026-11*
   > [mhgu-forge](https://crates.io/crates/mhgu-forge) Rust API for writing MHGU forge plugins; [cargo-mhgu-forge](https://crates.io/crates/cargo-mhgu-forge) cargo subcommand for initializing and building MHGU forge plugins (NRO). Code/plugin framework, not an asset editor.
 
 # Custom Quests
 * MHGUQuestEditor (Fexty)
-  > [MHGUQuestEditor Download](https://github.com/Fexty12573/MHGUQuestEditor/releases) A custom quest editor for MHGU.
+  > [MHGUQuestEditor Download](https://github.com/Fexty12573/MHGUQuestEditor/releases) A custom quest editor for MHGU (WIP)
