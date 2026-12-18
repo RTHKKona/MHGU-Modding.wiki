@@ -30,6 +30,10 @@
   > For working with .wav files and finding sample values, loop start and end points.
 
 ## Models
+* MHGU SkinLoader Blender Addon (Morerokk/Rokk)
+  > [Github Repo](https://github.com/morerokk/mhgu-skinloader-blenderexportplugin)
+  > A Blender add-on that turns a humanoid model (FBX, glTF/GLB, VRM, XNALara/XPS, Valve SMD, or a .blend) into a skin for [Skin Loader](https://gamebanana.com/mods/744723), the Monster Hunter Generations Ultimate mod that shows a custom model on your hunter. It works on Nintendo Switch, Eden, Ryujinx and MHGURecomp.
+
 * MT Framework CrossPlat (yssazsj) — *last updated 2026-07-17*
   > [MT_Framework_CrossPlat Github](https://github.com/yssazsj/MT_Framework_CrossPlat)
   > Blender add-on for importing **and exporting** `.mod` models for MH3G, MH4G and MHXX/GU. Auto-detects format; supports vertex weights, UVs, normals and tangents. AI-assisted project, work in progress.
