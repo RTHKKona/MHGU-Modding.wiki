@@ -12,6 +12,14 @@
 </list>
 
 
+### General Game Modding
+<general>
+  * [Mod Loading Information](https://github.com/RTHKKona/MHGU-Modding/wiki/Mod-Loading-Info)
+  * [General Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/General-Modding)
+  * [GUI Editing](https://github.com/RTHKKona/MHGU-Modding/wiki/GUI-Editing)
+  * [Font Editing](https://github.com/RTHKKona/MHGU-Modding/wiki/Font-Editing)
+</general>
+
 ## Gameplay Info/Saves
 
   <gameplay>
@@ -60,13 +68,6 @@
   * [Weapon Parameters](https://github.com/RTHKKona/MHGU-Modding/wiki/Weapon-Parameter-Modding)
 </weapon>
 
-### General Game Modding
-<general>
-
-  * [General Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/General-Modding)
-  * [GUI Editing](https://github.com/RTHKKona/MHGU-Modding/wiki/GUI-Editing)
-  * [Font Editing](https://github.com/RTHKKona/MHGU-Modding/wiki/Font-Editing)
-</general>
 
 ## Custom Quest Modding
 <CQ>
