@@ -21,7 +21,7 @@ Enablement differs per runtime:
 * Morerokk's Recomp: `mods/load_order.txt`, one mod folder per line, first to last. Engine modules use `engine_modules/enabled.txt` as above. A folder added later that is neither listed nor marked off loads after the listed ones.
 
 ***
-In terms of romfs file additions - ordering for Recomp and Eden load where later mods override older mods that adjust the same files. Eden's order is the `NN_` prefix, Recomp's is the line order in `load_order.txt`. Whereas Ryujinx is First In and blocks any repeats afterwards that attempt to load the same file. i.e buh.arc is loaded and then another mod that tries to load buh.arc is ignored entirely.
+In terms of romfs file additions - ordering for Recomp and Eden load where later mods override older mods that adjust the same files. Eden's order is the `NN_` prefix, Recomp's mod order is in `load_order.txt`. Whereas Ryujinx is "First In" and blocks any repeats afterwards that attempt to load the same file. i.e buh.arc is loaded and then another mod that tries to load buh.arc is ignored entirely.
 
 On the Recomp, two mods sharing an .arc that touch different entries are merged entry-by-entry and aren't a conflict at all; only entries both mods actually changed count, and the later mod's version wins those.
 
