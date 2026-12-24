@@ -13,11 +13,14 @@
 
 
 ### General Game Modding
+
 <general>
+
   * [Mod Loading Information](https://github.com/RTHKKona/MHGU-Modding/wiki/Mod-Loading-Info)
   * [General Modding](https://github.com/RTHKKona/MHGU-Modding/wiki/General-Modding)
   * [GUI Editing](https://github.com/RTHKKona/MHGU-Modding/wiki/GUI-Editing)
   * [Font Editing](https://github.com/RTHKKona/MHGU-Modding/wiki/Font-Editing)
+
 </general>
 
 ## Gameplay Info/Saves
